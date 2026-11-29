@@ -25,7 +25,7 @@
 | 22 | [nipreps-data/epi-references-derivatives](https://github.com/nipreps-data/epi-references-derivatives) | 0 | :heavy_check_mark: |  |  | 2021-01-29 12:38:14+00:00 |
 | 23 | [nipreps-data/nirodents-bold-se](https://github.com/nipreps-data/nirodents-bold-se) | 0 | :heavy_check_mark: |  |  | 2021-01-13 14:31:06+00:00 |
 | 24 | [nipreps-data/nirodents-bold-se-derivatives](https://github.com/nipreps-data/nirodents-bold-se-derivatives) | 0 | :heavy_check_mark: |  |  | 2021-01-13 14:21:02+00:00 |
-| 25 | [nipreps-data/nitransforms-tests](https://github.com/nipreps-data/nitransforms-tests) | 0 | :heavy_check_mark: |  |  | 2021-06-18 08:41:23+00:00 |
+| 25 | [nipreps-data/nitransforms-tests](https://github.com/nipreps-data/nitransforms-tests) | 0 | :heavy_check_mark: |  |  | 2026-11-22 15:26:12+00:00 |
 | 26 | [nipreps-data/niworkflows-data](https://github.com/nipreps-data/niworkflows-data) | 0 | :heavy_check_mark: |  |  | 2022-03-18 21:15:46+00:00 |
 
 ## Gone

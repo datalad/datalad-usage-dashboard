@@ -1,8 +1,8 @@
 ## Active
-| # | Repository (8) | Stars (1038) | Dataset | `run` (8) | `containers-run` | Last Modified |
+| # | Repository (8) | Stars (1049) | Dataset | `run` (8) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [linkml/linkml](https://github.com/linkml/linkml) | 703 |  | :heavy_check_mark: |  | 2026-11-14 16:19:30+00:00 |
-| 2 | [linkml/linkml-map](https://github.com/linkml/linkml-map) | 50 |  | :heavy_check_mark: |  | 2026-11-12 19:47:39+00:00 |
+| 1 | [linkml/linkml](https://github.com/linkml/linkml) | 712 |  | :heavy_check_mark: |  | 2026-11-27 22:05:46+00:00 |
+| 2 | [linkml/linkml-map](https://github.com/linkml/linkml-map) | 52 |  | :heavy_check_mark: |  | 2026-11-26 19:48:09+00:00 |
 | 3 | [linkml/linkml-model](https://github.com/linkml/linkml-model) | 100 |  | :heavy_check_mark: |  | 2026-11-01 11:36:08+00:00 |
 | 4 | [linkml/linkml-project-cookiecutter](https://github.com/linkml/linkml-project-cookiecutter) | 26 |  | :heavy_check_mark: |  | 2025-10-23 21:36:05+00:00 |
 | 5 | [linkml/linkml-registry](https://github.com/linkml/linkml-registry) | 20 |  | :heavy_check_mark: |  | 2026-07-27 10:52:24+00:00 |
