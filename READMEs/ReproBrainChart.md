@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (24) | Stars (18) | Dataset (13) | `run` (15) | `containers-run` | Last Modified |
+| # | Repository (24) | Stars (20) | Dataset (13) | `run` (15) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [ReproBrainChart/BHRC_BIDS](https://github.com/ReproBrainChart/BHRC_BIDS) | 0 | :heavy_check_mark: |  |  | 2024-05-30 22:40:30+00:00 |
 | 2 | [ReproBrainChart/BHRC_CPAC](https://github.com/ReproBrainChart/BHRC_CPAC) | 0 | :heavy_check_mark: | :heavy_check_mark: |  | 2026-05-26 19:32:14+00:00 |
@@ -20,9 +20,9 @@
 | 17 | [ReproBrainChart/NKI_BIDS](https://github.com/ReproBrainChart/NKI_BIDS) | 2 | :heavy_check_mark: |  |  | 2024-06-17 20:46:25+00:00 |
 | 18 | [ReproBrainChart/NKI_CPAC](https://github.com/ReproBrainChart/NKI_CPAC) | 1 |  | :heavy_check_mark: |  | 2026-05-28 14:32:01+00:00 |
 | 19 | [ReproBrainChart/NKI_FreeSurfer](https://github.com/ReproBrainChart/NKI_FreeSurfer) | 0 | :heavy_check_mark: |  |  | 2024-06-07 19:23:53+00:00 |
-| 20 | [ReproBrainChart/PNC_BIDS](https://github.com/ReproBrainChart/PNC_BIDS) | 1 | :heavy_check_mark: | :heavy_check_mark: |  | 2024-06-17 20:49:57+00:00 |
+| 20 | [ReproBrainChart/PNC_BIDS](https://github.com/ReproBrainChart/PNC_BIDS) | 2 | :heavy_check_mark: | :heavy_check_mark: |  | 2024-06-17 20:49:57+00:00 |
 | 21 | [ReproBrainChart/PNC_CPAC](https://github.com/ReproBrainChart/PNC_CPAC) | 0 |  | :heavy_check_mark: |  | 2026-05-27 15:58:29+00:00 |
-| 22 | [ReproBrainChart/PNC_FreeSurfer](https://github.com/ReproBrainChart/PNC_FreeSurfer) | 4 | :heavy_check_mark: |  |  | 2024-06-07 19:20:54+00:00 |
+| 22 | [ReproBrainChart/PNC_FreeSurfer](https://github.com/ReproBrainChart/PNC_FreeSurfer) | 5 | :heavy_check_mark: |  |  | 2024-06-07 19:20:54+00:00 |
 | 23 | [ReproBrainChart/PNC_fMRIPrep-Anat](https://github.com/ReproBrainChart/PNC_fMRIPrep-Anat) | 0 |  | :heavy_check_mark: |  | 2026-10-16 19:43:40+00:00 |
 | 24 | [ReproBrainChart/rbc-analysis-template](https://github.com/ReproBrainChart/rbc-analysis-template) | 1 | :heavy_check_mark: |  |  | 2025-02-25 02:47:25+00:00 |
 

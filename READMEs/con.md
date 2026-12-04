@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (28) | Stars (150) | Dataset (2) | `run` (28) | `containers-run` | Last Modified |
+| # | Repository (29) | Stars (152) | Dataset (2) | `run` (29) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [con/.github](https://github.com/con/.github) | 0 |  | :heavy_check_mark: |  | 2026-07-08 15:59:17+00:00 |
 | 2 | [con/annextube](https://github.com/con/annextube) | 3 |  | :heavy_check_mark: |  | 2026-11-23 13:57:48+00:00 |
@@ -21,14 +21,15 @@
 | 18 | [con/serve](https://github.com/con/serve) | 0 |  | :heavy_check_mark: |  | 2026-11-09 22:04:14+00:00 |
 | 19 | [con/serve-wayback-archive-demo](https://github.com/con/serve-wayback-archive-demo) | 0 |  | :heavy_check_mark: |  | 2026-05-11 15:25:00+00:00 |
 | 20 | [con/shub](https://github.com/con/shub) | 1 | :heavy_check_mark: | :heavy_check_mark: |  | 2023-10-19 16:30:00+00:00 |
-| 21 | [con/solidation](https://github.com/con/solidation) | 0 |  | :heavy_check_mark: |  | 2026-10-13 01:27:19+00:00 |
-| 22 | [con/talks](https://github.com/con/talks) | 0 |  | :heavy_check_mark: |  | 2026-11-11 03:16:07+00:00 |
-| 23 | [con/tinuous](https://github.com/con/tinuous) | 10 |  | :heavy_check_mark: |  | 2026-08-21 17:59:37+00:00 |
-| 24 | [con/tributors](https://github.com/con/tributors) | 14 |  | :heavy_check_mark: |  | 2026-05-19 18:13:13+00:00 |
-| 25 | [con/try-aind-1](https://github.com/con/try-aind-1) | 0 |  | :heavy_check_mark: |  | 2025-11-13 21:10:33+00:00 |
-| 26 | [con/visidata-demos](https://github.com/con/visidata-demos) | 1 |  | :heavy_check_mark: |  | 2026-09-15 19:18:06+00:00 |
-| 27 | [con/yarikoptic-historia](https://github.com/con/yarikoptic-historia) | 0 |  | :heavy_check_mark: |  | 2026-11-03 04:48:53+00:00 |
-| 28 | [con/yolo](https://github.com/con/yolo) | 15 |  | :heavy_check_mark: |  | 2026-09-17 23:18:16+00:00 |
+| 21 | [con/skills](https://github.com/con/skills) | 2 |  | :heavy_check_mark: |  | 2026-12-04 03:43:54+00:00 |
+| 22 | [con/solidation](https://github.com/con/solidation) | 0 |  | :heavy_check_mark: |  | 2026-10-13 01:27:19+00:00 |
+| 23 | [con/talks](https://github.com/con/talks) | 0 |  | :heavy_check_mark: |  | 2026-11-11 03:16:07+00:00 |
+| 24 | [con/tinuous](https://github.com/con/tinuous) | 10 |  | :heavy_check_mark: |  | 2026-08-21 17:59:37+00:00 |
+| 25 | [con/tributors](https://github.com/con/tributors) | 14 |  | :heavy_check_mark: |  | 2026-05-19 18:13:13+00:00 |
+| 26 | [con/try-aind-1](https://github.com/con/try-aind-1) | 0 |  | :heavy_check_mark: |  | 2025-11-13 21:10:33+00:00 |
+| 27 | [con/visidata-demos](https://github.com/con/visidata-demos) | 1 |  | :heavy_check_mark: |  | 2026-09-15 19:18:06+00:00 |
+| 28 | [con/yarikoptic-historia](https://github.com/con/yarikoptic-historia) | 0 |  | :heavy_check_mark: |  | 2026-11-03 04:48:53+00:00 |
+| 29 | [con/yolo](https://github.com/con/yolo) | 15 |  | :heavy_check_mark: |  | 2026-09-17 23:18:16+00:00 |
 
 ## Gone
 No repositories found!
