@@ -6,7 +6,7 @@
 | 3 | [nipy/nibabel](https://github.com/nipy/nibabel) | 809 |  | :heavy_check_mark: |  | 2026-11-20 17:51:12+00:00 |
 | 4 | [nipy/nipype](https://github.com/nipy/nipype) | 838 |  | :heavy_check_mark: |  | 2026-11-23 04:24:18+00:00 |
 | 5 | [nipy/nitime](https://github.com/nipy/nitime) | 265 |  | :heavy_check_mark: |  | 2026-11-18 14:45:02+00:00 |
-| 6 | [nipy/nitransforms](https://github.com/nipy/nitransforms) | 36 |  | :heavy_check_mark: |  | 2026-11-22 16:06:16+00:00 |
+| 6 | [nipy/nitransforms](https://github.com/nipy/nitransforms) | 36 |  | :heavy_check_mark: |  | 2026-12-04 17:37:44+00:00 |
 
 ## Gone
 No repositories found!

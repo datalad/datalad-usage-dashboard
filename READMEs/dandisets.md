@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (974) | Stars (17) | Dataset (974) | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (977) | Stars (17) | Dataset (977) | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [dandisets/000003](https://github.com/dandisets/000003) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:45:26+00:00 |
 | 2 | [dandisets/000004](https://github.com/dandisets/000004) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:22:27+00:00 |
@@ -302,7 +302,7 @@
 | 299 | [dandisets/000617](https://github.com/dandisets/000617) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:12:41+00:00 |
 | 300 | [dandisets/000618](https://github.com/dandisets/000618) | 0 | :heavy_check_mark: |  |  | 2026-09-29 16:15:08+00:00 |
 | 301 | [dandisets/000619](https://github.com/dandisets/000619) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:12:22+00:00 |
-| 302 | [dandisets/000620](https://github.com/dandisets/000620) | 0 | :heavy_check_mark: |  |  | 2026-10-19 20:15:31+00:00 |
+| 302 | [dandisets/000620](https://github.com/dandisets/000620) | 0 | :heavy_check_mark: |  |  | 2026-12-04 03:46:23+00:00 |
 | 303 | [dandisets/000623](https://github.com/dandisets/000623) | 0 | :heavy_check_mark: |  |  | 2026-10-31 02:00:31+00:00 |
 | 304 | [dandisets/000624](https://github.com/dandisets/000624) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:12:29+00:00 |
 | 305 | [dandisets/000625](https://github.com/dandisets/000625) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:12:30+00:00 |
@@ -972,9 +972,12 @@
 | 969 | [dandisets/002102](https://github.com/dandisets/002102) | 0 | :heavy_check_mark: |  |  | 2026-12-02 03:16:06+00:00 |
 | 970 | [dandisets/002103](https://github.com/dandisets/002103) | 0 | :heavy_check_mark: |  |  | 2026-12-02 19:01:30+00:00 |
 | 971 | [dandisets/002105](https://github.com/dandisets/002105) | 0 | :heavy_check_mark: |  |  | 2026-12-04 21:46:55+00:00 |
-| 972 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
-| 973 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
-| 974 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
+| 972 | [dandisets/002133](https://github.com/dandisets/002133) | 0 | :heavy_check_mark: |  |  | 2026-12-07 15:32:31+00:00 |
+| 973 | [dandisets/002134](https://github.com/dandisets/002134) | 0 | :heavy_check_mark: |  |  | 2026-12-07 16:46:04+00:00 |
+| 974 | [dandisets/002169](https://github.com/dandisets/002169) | 0 | :heavy_check_mark: |  |  | 2026-12-07 17:16:13+00:00 |
+| 975 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
+| 976 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
+| 977 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
 
 ## Gone
 | # | Repository (23) | Stars (1) | Dataset (23) | `run` | `containers-run` | Last Modified |
