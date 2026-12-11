@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (1908) | Stars (577) | Dataset (1908) | `run` (3) | `containers-run` (1) | Last Modified |
+| # | Repository (1909) | Stars (577) | Dataset (1909) | `run` (3) | `containers-run` (1) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [OpenNeuroDatasets/ds000001](https://github.com/OpenNeuroDatasets/ds000001) | 1 | :heavy_check_mark: |  |  | 2020-09-01 17:26:01+00:00 |
 | 2 | [OpenNeuroDatasets/ds000002](https://github.com/OpenNeuroDatasets/ds000002) | 2 | :heavy_check_mark: |  |  | 2020-08-17 19:59:17+00:00 |
@@ -1345,7 +1345,7 @@
 | 1342 | [OpenNeuroDatasets/ds006159](https://github.com/OpenNeuroDatasets/ds006159) | 0 | :heavy_check_mark: |  |  | 2025-05-27 15:36:05+00:00 |
 | 1343 | [OpenNeuroDatasets/ds006169](https://github.com/OpenNeuroDatasets/ds006169) | 0 | :heavy_check_mark: |  |  | 2026-07-10 18:10:03+00:00 |
 | 1344 | [OpenNeuroDatasets/ds006171](https://github.com/OpenNeuroDatasets/ds006171) | 0 | :heavy_check_mark: |  |  | 2025-04-24 14:28:24+00:00 |
-| 1345 | [OpenNeuroDatasets/ds006179](https://github.com/OpenNeuroDatasets/ds006179) | 0 | :heavy_check_mark: |  |  | 2025-04-24 21:42:36+00:00 |
+| 1345 | [OpenNeuroDatasets/ds006179](https://github.com/OpenNeuroDatasets/ds006179) | 0 | :heavy_check_mark: |  |  | 2026-11-30 18:24:50+00:00 |
 | 1346 | [OpenNeuroDatasets/ds006181](https://github.com/OpenNeuroDatasets/ds006181) | 0 | :heavy_check_mark: |  |  | 2025-04-28 18:13:22+00:00 |
 | 1347 | [OpenNeuroDatasets/ds006182](https://github.com/OpenNeuroDatasets/ds006182) | 0 | :heavy_check_mark: |  |  | 2026-02-10 17:04:53+00:00 |
 | 1348 | [OpenNeuroDatasets/ds006184](https://github.com/OpenNeuroDatasets/ds006184) | 0 | :heavy_check_mark: |  |  | 2026-02-10 17:35:22+00:00 |
@@ -1909,6 +1909,7 @@
 | 1906 | [OpenNeuroDatasets/ds009169](https://github.com/OpenNeuroDatasets/ds009169) | 0 | :heavy_check_mark: |  |  | 2026-12-07 16:44:59+00:00 |
 | 1907 | [OpenNeuroDatasets/ds009181](https://github.com/OpenNeuroDatasets/ds009181) | 0 | :heavy_check_mark: |  |  | 2026-12-10 06:01:54+00:00 |
 | 1908 | [OpenNeuroDatasets/ds009187](https://github.com/OpenNeuroDatasets/ds009187) | 0 | :heavy_check_mark: |  |  | 2026-12-10 18:45:06+00:00 |
+| 1909 | [OpenNeuroDatasets/ds009189](https://github.com/OpenNeuroDatasets/ds009189) | 0 | :heavy_check_mark: |  |  | 2026-12-11 18:44:38+00:00 |
 
 ## Gone
 | # | Repository (47) | Stars (2) | Dataset (47) | `run` | `containers-run` | Last Modified |
