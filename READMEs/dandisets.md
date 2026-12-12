@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (980) | Stars (17) | Dataset (980) | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (981) | Stars (17) | Dataset (981) | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [dandisets/000003](https://github.com/dandisets/000003) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:45:26+00:00 |
 | 2 | [dandisets/000004](https://github.com/dandisets/000004) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:22:27+00:00 |
@@ -695,7 +695,7 @@
 | 692 | [dandisets/001525](https://github.com/dandisets/001525) | 0 | :heavy_check_mark: |  |  | 2026-10-08 05:10:36+00:00 |
 | 693 | [dandisets/001526](https://github.com/dandisets/001526) | 0 | :heavy_check_mark: |  |  | 2026-10-08 05:11:01+00:00 |
 | 694 | [dandisets/001527](https://github.com/dandisets/001527) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:22:08+00:00 |
-| 695 | [dandisets/001528](https://github.com/dandisets/001528) | 0 | :heavy_check_mark: |  |  | 2026-09-01 15:31:03+00:00 |
+| 695 | [dandisets/001528](https://github.com/dandisets/001528) | 0 | :heavy_check_mark: |  |  | 2026-12-02 22:01:11+00:00 |
 | 696 | [dandisets/001529](https://github.com/dandisets/001529) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:22:09+00:00 |
 | 697 | [dandisets/001530](https://github.com/dandisets/001530) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:39:59+00:00 |
 | 698 | [dandisets/001532](https://github.com/dandisets/001532) | 0 | :heavy_check_mark: |  |  | 2026-09-29 16:18:51+00:00 |
@@ -778,7 +778,7 @@
 | 775 | [dandisets/001698](https://github.com/dandisets/001698) | 0 | :heavy_check_mark: |  |  | 2026-01-16 21:03:52+00:00 |
 | 776 | [dandisets/001699](https://github.com/dandisets/001699) | 0 | :heavy_check_mark: |  |  | 2026-09-17 23:32:38+00:00 |
 | 777 | [dandisets/001700](https://github.com/dandisets/001700) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:44:49+00:00 |
-| 778 | [dandisets/001701](https://github.com/dandisets/001701) | 0 | :heavy_check_mark: |  |  | 2026-01-20 04:05:51+00:00 |
+| 778 | [dandisets/001701](https://github.com/dandisets/001701) | 0 | :heavy_check_mark: |  |  | 2026-12-02 20:47:15+00:00 |
 | 779 | [dandisets/001702](https://github.com/dandisets/001702) | 0 | :heavy_check_mark: |  |  | 2026-04-10 21:04:28+00:00 |
 | 780 | [dandisets/001703](https://github.com/dandisets/001703) | 0 | :heavy_check_mark: |  |  | 2026-01-23 07:06:44+00:00 |
 | 781 | [dandisets/001704](https://github.com/dandisets/001704) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:46:05+00:00 |
@@ -828,7 +828,7 @@
 | 825 | [dandisets/001792](https://github.com/dandisets/001792) | 0 | :heavy_check_mark: |  |  | 2026-04-23 20:23:02+00:00 |
 | 826 | [dandisets/001794](https://github.com/dandisets/001794) | 0 | :heavy_check_mark: |  |  | 2026-04-26 07:28:30+00:00 |
 | 827 | [dandisets/001827](https://github.com/dandisets/001827) | 0 | :heavy_check_mark: |  |  | 2026-05-05 14:10:51+00:00 |
-| 828 | [dandisets/001828](https://github.com/dandisets/001828) | 0 | :heavy_check_mark: |  |  | 2026-11-18 11:46:41+00:00 |
+| 828 | [dandisets/001828](https://github.com/dandisets/001828) | 0 | :heavy_check_mark: |  |  | 2026-12-03 15:33:16+00:00 |
 | 829 | [dandisets/001829](https://github.com/dandisets/001829) | 0 | :heavy_check_mark: |  |  | 2026-12-03 15:46:24+00:00 |
 | 830 | [dandisets/001830](https://github.com/dandisets/001830) | 0 | :heavy_check_mark: |  |  | 2026-04-30 21:04:06+00:00 |
 | 831 | [dandisets/001832](https://github.com/dandisets/001832) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:52:07+00:00 |
@@ -865,7 +865,7 @@
 | 862 | [dandisets/001870](https://github.com/dandisets/001870) | 0 | :heavy_check_mark: |  |  | 2026-08-21 22:17:24+00:00 |
 | 863 | [dandisets/001871](https://github.com/dandisets/001871) | 0 | :heavy_check_mark: |  |  | 2026-08-21 22:18:39+00:00 |
 | 864 | [dandisets/001872](https://github.com/dandisets/001872) | 0 | :heavy_check_mark: |  |  | 2026-08-21 22:19:31+00:00 |
-| 865 | [dandisets/001873](https://github.com/dandisets/001873) | 0 | :heavy_check_mark: |  |  | 2026-11-12 02:46:06+00:00 |
+| 865 | [dandisets/001873](https://github.com/dandisets/001873) | 0 | :heavy_check_mark: |  |  | 2026-12-12 17:45:31+00:00 |
 | 866 | [dandisets/001874](https://github.com/dandisets/001874) | 0 | :heavy_check_mark: |  |  | 2026-08-21 22:22:33+00:00 |
 | 867 | [dandisets/001875](https://github.com/dandisets/001875) | 0 | :heavy_check_mark: |  |  | 2026-08-22 00:01:17+00:00 |
 | 868 | [dandisets/001876](https://github.com/dandisets/001876) | 0 | :heavy_check_mark: |  |  | 2026-10-14 10:04:07+00:00 |
@@ -887,7 +887,7 @@
 | 884 | [dandisets/001930](https://github.com/dandisets/001930) | 0 | :heavy_check_mark: |  |  | 2026-08-21 23:06:45+00:00 |
 | 885 | [dandisets/001931](https://github.com/dandisets/001931) | 0 | :heavy_check_mark: |  |  | 2026-08-21 23:07:13+00:00 |
 | 886 | [dandisets/001932](https://github.com/dandisets/001932) | 0 | :heavy_check_mark: |  |  | 2026-08-21 23:07:41+00:00 |
-| 887 | [dandisets/001933](https://github.com/dandisets/001933) | 0 | :heavy_check_mark: |  |  | 2026-11-24 11:32:54+00:00 |
+| 887 | [dandisets/001933](https://github.com/dandisets/001933) | 0 | :heavy_check_mark: |  |  | 2026-12-03 13:33:43+00:00 |
 | 888 | [dandisets/001934](https://github.com/dandisets/001934) | 0 | :heavy_check_mark: |  |  | 2026-08-21 23:08:15+00:00 |
 | 889 | [dandisets/001937](https://github.com/dandisets/001937) | 0 | :heavy_check_mark: |  |  | 2026-08-21 23:10:23+00:00 |
 | 890 | [dandisets/001938](https://github.com/dandisets/001938) | 0 | :heavy_check_mark: |  |  | 2026-09-09 17:02:25+00:00 |
@@ -978,9 +978,10 @@
 | 975 | [dandisets/002170](https://github.com/dandisets/002170) | 0 | :heavy_check_mark: |  |  | 2026-12-08 23:54:01+00:00 |
 | 976 | [dandisets/002172](https://github.com/dandisets/002172) | 0 | :heavy_check_mark: |  |  | 2026-12-10 00:16:12+00:00 |
 | 977 | [dandisets/002173](https://github.com/dandisets/002173) | 0 | :heavy_check_mark: |  |  | 2026-12-11 21:16:09+00:00 |
-| 978 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
-| 979 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
-| 980 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
+| 978 | [dandisets/002174](https://github.com/dandisets/002174) | 0 | :heavy_check_mark: |  |  | 2026-12-12 20:29:47+00:00 |
+| 979 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
+| 980 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
+| 981 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
 
 ## Gone
 | # | Repository (23) | Stars (1) | Dataset (23) | `run` | `containers-run` | Last Modified |
