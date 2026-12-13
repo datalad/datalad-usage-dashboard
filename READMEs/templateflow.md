@@ -30,7 +30,7 @@
 | 27 | [templateflow/tpl-WHS](https://github.com/templateflow/tpl-WHS) | 0 | :heavy_check_mark: |  |  | 2025-11-13 20:37:01+00:00 |
 | 28 | [templateflow/tpl-dhcpAsym](https://github.com/templateflow/tpl-dhcpAsym) | 0 | :heavy_check_mark: |  |  | 2025-11-12 17:49:50+00:00 |
 | 29 | [templateflow/tpl-dhcpSym](https://github.com/templateflow/tpl-dhcpSym) | 0 | :heavy_check_mark: |  |  | 2024-02-13 14:03:33+00:00 |
-| 30 | [templateflow/tpl-dhcpVol](https://github.com/templateflow/tpl-dhcpVol) | 0 | :heavy_check_mark: | :heavy_check_mark: |  | 2024-02-14 21:24:45+00:00 |
+| 30 | [templateflow/tpl-dhcpVol](https://github.com/templateflow/tpl-dhcpVol) | 0 | :heavy_check_mark: | :heavy_check_mark: |  | 2026-12-11 10:26:13+00:00 |
 | 31 | [templateflow/tpl-fsLR](https://github.com/templateflow/tpl-fsLR) | 2 | :heavy_check_mark: |  |  | 2022-04-15 08:23:13+00:00 |
 | 32 | [templateflow/tpl-fsaverage](https://github.com/templateflow/tpl-fsaverage) | 0 | :heavy_check_mark: |  |  | 2024-04-15 09:10:29+00:00 |
 | 33 | [templateflow/tpl-onavg](https://github.com/templateflow/tpl-onavg) | 9 | :heavy_check_mark: |  |  | 2025-11-13 19:51:48+00:00 |

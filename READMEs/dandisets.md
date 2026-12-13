@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (981) | Stars (17) | Dataset (981) | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (981) | Stars (18) | Dataset (981) | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [dandisets/000003](https://github.com/dandisets/000003) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:45:26+00:00 |
 | 2 | [dandisets/000004](https://github.com/dandisets/000004) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:22:27+00:00 |
@@ -806,7 +806,7 @@
 | 803 | [dandisets/001765](https://github.com/dandisets/001765) | 0 | :heavy_check_mark: |  |  | 2026-09-29 16:21:31+00:00 |
 | 804 | [dandisets/001766](https://github.com/dandisets/001766) | 0 | :heavy_check_mark: |  |  | 2026-03-13 17:04:17+00:00 |
 | 805 | [dandisets/001767](https://github.com/dandisets/001767) | 0 | :heavy_check_mark: |  |  | 2026-03-18 15:05:46+00:00 |
-| 806 | [dandisets/001768](https://github.com/dandisets/001768) | 0 | :heavy_check_mark: |  |  | 2026-10-08 05:28:00+00:00 |
+| 806 | [dandisets/001768](https://github.com/dandisets/001768) | 1 | :heavy_check_mark: |  |  | 2026-10-08 05:28:00+00:00 |
 | 807 | [dandisets/001769](https://github.com/dandisets/001769) | 0 | :heavy_check_mark: |  |  | 2026-12-04 21:35:45+00:00 |
 | 808 | [dandisets/001771](https://github.com/dandisets/001771) | 0 | :heavy_check_mark: |  |  | 2026-04-09 16:06:39+00:00 |
 | 809 | [dandisets/001773](https://github.com/dandisets/001773) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:47:09+00:00 |
@@ -967,7 +967,7 @@
 | 964 | [dandisets/002097](https://github.com/dandisets/002097) | 0 | :heavy_check_mark: |  |  | 2026-11-24 22:16:27+00:00 |
 | 965 | [dandisets/002098](https://github.com/dandisets/002098) | 0 | :heavy_check_mark: |  |  | 2026-11-26 17:33:18+00:00 |
 | 966 | [dandisets/002099](https://github.com/dandisets/002099) | 0 | :heavy_check_mark: |  |  | 2026-11-27 18:01:27+00:00 |
-| 967 | [dandisets/002100](https://github.com/dandisets/002100) | 0 | :heavy_check_mark: |  |  | 2026-11-28 19:15:56+00:00 |
+| 967 | [dandisets/002100](https://github.com/dandisets/002100) | 0 | :heavy_check_mark: |  |  | 2026-12-02 19:46:19+00:00 |
 | 968 | [dandisets/002101](https://github.com/dandisets/002101) | 0 | :heavy_check_mark: |  |  | 2026-11-30 17:11:51+00:00 |
 | 969 | [dandisets/002102](https://github.com/dandisets/002102) | 0 | :heavy_check_mark: |  |  | 2026-12-02 03:16:06+00:00 |
 | 970 | [dandisets/002103](https://github.com/dandisets/002103) | 0 | :heavy_check_mark: |  |  | 2026-12-02 19:01:30+00:00 |

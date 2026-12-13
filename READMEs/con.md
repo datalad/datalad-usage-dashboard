@@ -12,7 +12,7 @@
 | 9 | [con/duct-gallery](https://github.com/con/duct-gallery) | 0 |  | :heavy_check_mark: |  | 2026-09-16 13:48:07+00:00 |
 | 10 | [con/eval-under](https://github.com/con/eval-under) | 0 |  | :heavy_check_mark: |  | 2026-12-07 17:23:43+00:00 |
 | 11 | [con/fscacher](https://github.com/con/fscacher) | 2 |  | :heavy_check_mark: |  | 2026-10-26 14:13:49+00:00 |
-| 12 | [con/git-annex](https://github.com/con/git-annex) | 31 |  | :heavy_check_mark: |  | 2026-11-25 20:47:24+00:00 |
+| 12 | [con/git-annex](https://github.com/con/git-annex) | 31 |  | :heavy_check_mark: |  | 2026-12-12 20:46:08+00:00 |
 | 13 | [con/journals](https://github.com/con/journals) | 0 |  | :heavy_check_mark: |  | 2024-05-03 21:05:38+00:00 |
 | 14 | [con/mechababs](https://github.com/con/mechababs) | 1 |  | :heavy_check_mark: |  | 2026-12-01 16:33:41+00:00 |
 | 15 | [con/nwb2bids](https://github.com/con/nwb2bids) | 5 |  | :heavy_check_mark: |  | 2026-11-16 18:27:28+00:00 |
