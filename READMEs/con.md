@@ -21,7 +21,7 @@
 | 18 | [con/serve](https://github.com/con/serve) | 0 |  | :heavy_check_mark: |  | 2026-11-09 22:04:14+00:00 |
 | 19 | [con/serve-wayback-archive-demo](https://github.com/con/serve-wayback-archive-demo) | 0 |  | :heavy_check_mark: |  | 2026-05-11 15:25:00+00:00 |
 | 20 | [con/shub](https://github.com/con/shub) | 1 | :heavy_check_mark: | :heavy_check_mark: |  | 2023-10-19 16:30:00+00:00 |
-| 21 | [con/skills](https://github.com/con/skills) | 2 |  | :heavy_check_mark: |  | 2026-12-04 03:43:54+00:00 |
+| 21 | [con/skills](https://github.com/con/skills) | 2 |  | :heavy_check_mark: |  | 2026-12-16 16:00:12+00:00 |
 | 22 | [con/solidation](https://github.com/con/solidation) | 0 |  | :heavy_check_mark: |  | 2026-10-13 01:27:19+00:00 |
 | 23 | [con/talks](https://github.com/con/talks) | 0 |  | :heavy_check_mark: |  | 2026-12-08 14:19:43+00:00 |
 | 24 | [con/tinuous](https://github.com/con/tinuous) | 10 |  | :heavy_check_mark: |  | 2026-08-21 17:59:37+00:00 |
