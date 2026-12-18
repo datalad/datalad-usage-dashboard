@@ -16,7 +16,7 @@
 | 13 | [ReproBrainChart/CCNP_fMRIPrep-Func](https://github.com/ReproBrainChart/CCNP_fMRIPrep-Func) | 0 |  | :heavy_check_mark: |  | 2026-07-01 18:06:18+00:00 |
 | 14 | [ReproBrainChart/HBN_BIDS](https://github.com/ReproBrainChart/HBN_BIDS) | 3 | :heavy_check_mark: | :heavy_check_mark: |  | 2026-12-09 21:43:25+00:00 |
 | 15 | [ReproBrainChart/HBN_CPAC](https://github.com/ReproBrainChart/HBN_CPAC) | 3 |  | :heavy_check_mark: |  | 2026-05-28 14:31:03+00:00 |
-| 16 | [ReproBrainChart/HBN_FreeSurfer](https://github.com/ReproBrainChart/HBN_FreeSurfer) | 0 | :heavy_check_mark: |  |  | 2024-06-07 19:22:52+00:00 |
+| 16 | [ReproBrainChart/HBN_FreeSurfer](https://github.com/ReproBrainChart/HBN_FreeSurfer) | 0 | :heavy_check_mark: |  |  | 2026-12-09 22:01:13+00:00 |
 | 17 | [ReproBrainChart/NKI_BIDS](https://github.com/ReproBrainChart/NKI_BIDS) | 3 | :heavy_check_mark: |  |  | 2024-06-17 20:46:25+00:00 |
 | 18 | [ReproBrainChart/NKI_CPAC](https://github.com/ReproBrainChart/NKI_CPAC) | 1 |  | :heavy_check_mark: |  | 2026-05-28 14:32:01+00:00 |
 | 19 | [ReproBrainChart/NKI_FreeSurfer](https://github.com/ReproBrainChart/NKI_FreeSurfer) | 0 | :heavy_check_mark: |  |  | 2024-06-07 19:23:53+00:00 |
