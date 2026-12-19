@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (1912) | Stars (580) | Dataset (1912) | `run` (3) | `containers-run` (1) | Last Modified |
+| # | Repository (1912) | Stars (582) | Dataset (1912) | `run` (3) | `containers-run` (1) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [OpenNeuroDatasets/ds000001](https://github.com/OpenNeuroDatasets/ds000001) | 1 | :heavy_check_mark: |  |  | 2020-09-01 17:26:01+00:00 |
 | 2 | [OpenNeuroDatasets/ds000002](https://github.com/OpenNeuroDatasets/ds000002) | 2 | :heavy_check_mark: |  |  | 2020-08-17 19:59:17+00:00 |
@@ -801,7 +801,7 @@
 | 798 | [OpenNeuroDatasets/ds004532](https://github.com/OpenNeuroDatasets/ds004532) | 0 | :heavy_check_mark: |  |  | 2023-05-18 15:43:06+00:00 |
 | 799 | [OpenNeuroDatasets/ds004533](https://github.com/OpenNeuroDatasets/ds004533) | 0 | :heavy_check_mark: |  |  | 2023-08-12 21:18:03+00:00 |
 | 800 | [OpenNeuroDatasets/ds004539](https://github.com/OpenNeuroDatasets/ds004539) | 1 | :heavy_check_mark: |  |  | 2024-01-19 01:33:56+00:00 |
-| 801 | [OpenNeuroDatasets/ds004541](https://github.com/OpenNeuroDatasets/ds004541) | 0 | :heavy_check_mark: |  |  | 2026-03-24 19:38:50+00:00 |
+| 801 | [OpenNeuroDatasets/ds004541](https://github.com/OpenNeuroDatasets/ds004541) | 1 | :heavy_check_mark: |  |  | 2026-03-24 19:38:50+00:00 |
 | 802 | [OpenNeuroDatasets/ds004542](https://github.com/OpenNeuroDatasets/ds004542) | 0 | :heavy_check_mark: |  |  | 2023-10-20 20:58:55+00:00 |
 | 803 | [OpenNeuroDatasets/ds004544](https://github.com/OpenNeuroDatasets/ds004544) | 0 | :heavy_check_mark: |  |  | 2023-03-30 20:34:58+00:00 |
 | 804 | [OpenNeuroDatasets/ds004551](https://github.com/OpenNeuroDatasets/ds004551) | 0 | :heavy_check_mark: |  |  | 2023-05-30 02:55:10+00:00 |
@@ -1716,7 +1716,7 @@
 | 1713 | [OpenNeuroDatasets/ds007792](https://github.com/OpenNeuroDatasets/ds007792) | 0 | :heavy_check_mark: |  |  | 2026-06-29 14:07:14+00:00 |
 | 1714 | [OpenNeuroDatasets/ds007799](https://github.com/OpenNeuroDatasets/ds007799) | 0 | :heavy_check_mark: |  |  | 2026-05-12 18:12:06+00:00 |
 | 1715 | [OpenNeuroDatasets/ds007801](https://github.com/OpenNeuroDatasets/ds007801) | 0 | :heavy_check_mark: |  |  | 2026-09-07 16:30:03+00:00 |
-| 1716 | [OpenNeuroDatasets/ds007806](https://github.com/OpenNeuroDatasets/ds007806) | 0 | :heavy_check_mark: |  |  | 2026-12-02 21:43:37+00:00 |
+| 1716 | [OpenNeuroDatasets/ds007806](https://github.com/OpenNeuroDatasets/ds007806) | 0 | :heavy_check_mark: |  |  | 2026-12-08 02:59:12+00:00 |
 | 1717 | [OpenNeuroDatasets/ds007808](https://github.com/OpenNeuroDatasets/ds007808) | 0 | :heavy_check_mark: |  |  | 2026-10-08 23:04:41+00:00 |
 | 1718 | [OpenNeuroDatasets/ds007813](https://github.com/OpenNeuroDatasets/ds007813) | 0 | :heavy_check_mark: |  |  | 2026-05-31 19:39:15+00:00 |
 | 1719 | [OpenNeuroDatasets/ds007816](https://github.com/OpenNeuroDatasets/ds007816) | 1 | :heavy_check_mark: |  |  | 2026-09-08 17:18:40+00:00 |
@@ -1749,7 +1749,7 @@
 | 1746 | [OpenNeuroDatasets/ds007958](https://github.com/OpenNeuroDatasets/ds007958) | 0 | :heavy_check_mark: |  |  | 2026-06-12 08:51:12+00:00 |
 | 1747 | [OpenNeuroDatasets/ds007964](https://github.com/OpenNeuroDatasets/ds007964) | 0 | :heavy_check_mark: |  |  | 2026-06-15 03:13:31+00:00 |
 | 1748 | [OpenNeuroDatasets/ds007968](https://github.com/OpenNeuroDatasets/ds007968) | 0 | :heavy_check_mark: |  |  | 2026-07-01 17:24:29+00:00 |
-| 1749 | [OpenNeuroDatasets/ds007987](https://github.com/OpenNeuroDatasets/ds007987) | 0 | :heavy_check_mark: |  |  | 2026-07-08 09:39:18+00:00 |
+| 1749 | [OpenNeuroDatasets/ds007987](https://github.com/OpenNeuroDatasets/ds007987) | 1 | :heavy_check_mark: |  |  | 2026-07-08 09:39:18+00:00 |
 | 1750 | [OpenNeuroDatasets/ds007990](https://github.com/OpenNeuroDatasets/ds007990) | 0 | :heavy_check_mark: |  |  | 2026-06-18 17:30:51+00:00 |
 | 1751 | [OpenNeuroDatasets/ds007993](https://github.com/OpenNeuroDatasets/ds007993) | 0 | :heavy_check_mark: |  |  | 2026-06-19 21:10:33+00:00 |
 | 1752 | [OpenNeuroDatasets/ds008003](https://github.com/OpenNeuroDatasets/ds008003) | 0 | :heavy_check_mark: |  |  | 2026-09-06 19:49:34+00:00 |
