@@ -3,7 +3,7 @@
 This file is automatically updated using GitHub Actions workflows. It lists Git repositories discovered on GitHub and other hosts that either are [DataLad](https://www.datalad.org) datasets or else had `datalad run` used on them. Furthermore, the [`datalad-repos.json`](./datalad-repos.json) file in this repository is used by https://registry.datalad.org/ to provide up-to-date metadata for these repositories and support metadata-based searches.
 
 # Summary
-- [GitHub](#github): [6629](#in-the-wild) in the wild + [6793](#inner-circle) inner-circle + [308](#gone) gone
+- [GitHub](#github): [6641](#in-the-wild) in the wild + [6793](#inner-circle) inner-circle + [308](#gone) gone
 - [OSF](#osf): [211](#active) active + [83](#gone-1) gone
 - [GIN](#gin): [991](#active-1) active + [13](#gone-2) gone
 - [hub.datalad.org](#hubdataladorg): [4634](#active-2) active + [1](#gone-3) gone
@@ -11,7 +11,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 
 # GitHub
 ## In the wild
-| # | Repository (6629) | Stars (1273913) | Dataset (5246) | `run` (1696) | `containers-run` (197) | Last Modified |
+| # | Repository (6641) | Stars (1275127) | Dataset (5258) | `run` (1696) | `containers-run` (197) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [1234563782/Nexus](https://github.com/1234563782/Nexus) | 1 |  | :heavy_check_mark: |  | 2026-08-15 13:49:55+00:00 |
 | 2 | [12Rameshwar/Open-AI](https://github.com/12Rameshwar/Open-AI) | 0 |  | :heavy_check_mark: |  | 2025-08-18 14:26:30+00:00 |
@@ -226,11 +226,11 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 211 | [Oivan-coder/ollama-webui](https://github.com/Oivan-coder/ollama-webui) | 0 |  | :heavy_check_mark: |  | 2026-07-17 19:01:18+00:00 |
 | 212 | [OleBialas/*](https://github.com/OleBialas) [(5)](READMEs/OleBialas.md) | [3](READMEs/OleBialas.md) | [:heavy_check_mark: (1)](READMEs/OleBialas.md) | [:heavy_check_mark: (4)](READMEs/OleBialas.md) |  | 2025-04-04 09:23:53+00:00 |
 | 213 | [OpenNeuroDatasets-JSONLD/*](https://github.com/OpenNeuroDatasets-JSONLD) [(414)](READMEs/OpenNeuroDatasets-JSONLD.md) | [0](READMEs/OpenNeuroDatasets-JSONLD.md) | [:heavy_check_mark: (414)](READMEs/OpenNeuroDatasets-JSONLD.md) |  |  | 2026-12-11 06:29:16+00:00 |
-| 214 | [OpenNeuroDatasets/*](https://github.com/OpenNeuroDatasets) [(1960)](READMEs/OpenNeuroDatasets.md) | [584](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (1960)](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (3)](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (1)](READMEs/OpenNeuroDatasets.md) | 2026-12-18 08:14:12+00:00 |
+| 214 | [OpenNeuroDatasets/*](https://github.com/OpenNeuroDatasets) [(1961)](READMEs/OpenNeuroDatasets.md) | [585](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (1961)](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (3)](READMEs/OpenNeuroDatasets.md) | [:heavy_check_mark: (1)](READMEs/OpenNeuroDatasets.md) | 2026-12-19 21:12:45+00:00 |
 | 215 | [OpenNeuroDerivatives/*](https://github.com/OpenNeuroDerivatives) [(619)](READMEs/OpenNeuroDerivatives.md) | [12](READMEs/OpenNeuroDerivatives.md) | [:heavy_check_mark: (473)](READMEs/OpenNeuroDerivatives.md) | [:heavy_check_mark: (147)](READMEs/OpenNeuroDerivatives.md) | [:heavy_check_mark: (147)](READMEs/OpenNeuroDerivatives.md) | 2026-06-05 21:33:24+00:00 |
 | 216 | [OpenNeuroDev/*](https://github.com/OpenNeuroDev) [(15)](READMEs/OpenNeuroDev.md) | [0](READMEs/OpenNeuroDev.md) | [:heavy_check_mark: (15)](READMEs/OpenNeuroDev.md) |  |  | 2026-10-22 10:05:26+00:00 |
 | 217 | [OpenNeuroOrg/*](https://github.com/OpenNeuroOrg) [(2)](READMEs/OpenNeuroOrg.md) | [165](READMEs/OpenNeuroOrg.md) |  | [:heavy_check_mark: (2)](READMEs/OpenNeuroOrg.md) |  | 2026-12-17 12:54:15+00:00 |
-| 218 | [OpenNeuroStudies/*](https://github.com/OpenNeuroStudies) [(34)](READMEs/OpenNeuroStudies.md) | [3](READMEs/OpenNeuroStudies.md) |  | [:heavy_check_mark: (34)](READMEs/OpenNeuroStudies.md) |  | 2026-09-16 04:46:26+00:00 |
+| 218 | [OpenNeuroStudies/*](https://github.com/OpenNeuroStudies) [(34)](READMEs/OpenNeuroStudies.md) | [4](READMEs/OpenNeuroStudies.md) |  | [:heavy_check_mark: (34)](READMEs/OpenNeuroStudies.md) |  | 2026-09-16 04:46:26+00:00 |
 | 219 | [OpenSourceBrain/DANDIArchiveShowcase](https://github.com/OpenSourceBrain/DANDIArchiveShowcase) | 3 |  | :heavy_check_mark: |  | 2025-05-07 10:33:38+00:00 |
 | 220 | [OziumPutares/*](https://github.com/OziumPutares) [(2)](READMEs/OziumPutares.md) | [0](READMEs/OziumPutares.md) |  | [:heavy_check_mark: (2)](READMEs/OziumPutares.md) |  | 2025-07-17 07:16:27+00:00 |
 | 221 | [PASTA-ELN/pasta-eln](https://github.com/PASTA-ELN/pasta-eln) | 10 |  | :heavy_check_mark: |  | 2026-12-08 14:32:50+00:00 |
@@ -289,7 +289,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 274 | [Silence-1031/my-nanobot](https://github.com/Silence-1031/my-nanobot) | 0 |  | :heavy_check_mark: |  | 2026-04-26 13:28:37+00:00 |
 | 275 | [SirraSneha18/azurefileshare](https://github.com/SirraSneha18/azurefileshare) | 0 |  | :heavy_check_mark: |  | 2024-08-12 18:52:01+00:00 |
 | 276 | [Somers1/plane](https://github.com/Somers1/plane) | 0 |  | :heavy_check_mark: |  | 2025-11-05 05:46:11+00:00 |
-| 277 | [SpikeInterface/*](https://github.com/SpikeInterface) [(2)](READMEs/SpikeInterface.md) | [165](READMEs/SpikeInterface.md) |  | [:heavy_check_mark: (2)](READMEs/SpikeInterface.md) |  | 2026-12-08 16:57:17+00:00 |
+| 277 | [SpikeInterface/*](https://github.com/SpikeInterface) [(2)](READMEs/SpikeInterface.md) | [166](READMEs/SpikeInterface.md) |  | [:heavy_check_mark: (2)](READMEs/SpikeInterface.md) |  | 2026-12-18 17:20:47+00:00 |
 | 278 | [TDXCORE/openchatui](https://github.com/TDXCORE/openchatui) | 0 |  | :heavy_check_mark: |  | 2025-09-07 20:48:42+00:00 |
 | 279 | [TIGRLab/human-connectome-project-openaccess](https://github.com/TIGRLab/human-connectome-project-openaccess) | 0 | :heavy_check_mark: |  |  | 2021-05-01 13:31:03+00:00 |
 | 280 | [TM-ACode/Dependabot_Core](https://github.com/TM-ACode/Dependabot_Core) | 0 |  | :heavy_check_mark: |  | 2026-11-16 05:53:44+00:00 |
@@ -379,7 +379,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 364 | [aspirerabbit/MICCAI-PSFHS-challenge](https://github.com/aspirerabbit/MICCAI-PSFHS-challenge) | 0 |  | :heavy_check_mark: |  | 2023-11-22 22:11:14+00:00 |
 | 365 | [ataha24/tpl-Agile12v2016](https://github.com/ataha24/tpl-Agile12v2016) | 0 | :heavy_check_mark: |  |  | 2023-02-07 19:50:30+00:00 |
 | 366 | [atiasavn/open-webui](https://github.com/atiasavn/open-webui) | 0 |  | :heavy_check_mark: |  | 2025-11-01 19:19:24+00:00 |
-| 367 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | 32939 |  | :heavy_check_mark: |  | 2026-12-07 12:04:41+00:00 |
+| 367 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | 33042 |  | :heavy_check_mark: |  | 2026-12-19 03:56:08+00:00 |
 | 368 | [auto-pi-lot/autopilot](https://github.com/auto-pi-lot/autopilot) | 95 |  | :heavy_check_mark: |  | 2025-02-19 08:42:06+00:00 |
 | 369 | [automationlearners/openwebui](https://github.com/automationlearners/openwebui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 00:57:07+00:00 |
 | 370 | [awslabs/*](https://github.com/awslabs) [(2)](READMEs/awslabs.md) | [1106](READMEs/awslabs.md) |  | [:heavy_check_mark: (2)](READMEs/awslabs.md) |  | 2026-12-09 22:22:56+00:00 |
@@ -392,7 +392,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 377 | [basil9584/LLMWEBAPP3](https://github.com/basil9584/LLMWEBAPP3) | 0 |  | :heavy_check_mark: |  | 2025-04-01 16:22:11+00:00 |
 | 378 | [bastiaanvanassche-tomtom/openstreetmap-presentation](https://github.com/bastiaanvanassche-tomtom/openstreetmap-presentation) | 0 |  | :heavy_check_mark: |  | 2025-04-23 08:20:23+00:00 |
 | 379 | [bats-core/bats-core](https://github.com/bats-core/bats-core) | 6390 |  | :heavy_check_mark: |  | 2026-12-07 19:02:25+00:00 |
-| 380 | [bbfrederick/rapidtide](https://github.com/bbfrederick/rapidtide) | 102 |  | :heavy_check_mark: |  | 2026-12-06 23:02:25+00:00 |
+| 380 | [bbfrederick/rapidtide](https://github.com/bbfrederick/rapidtide) | 102 |  | :heavy_check_mark: |  | 2026-12-18 19:29:30+00:00 |
 | 381 | [becharabechara/open-webui-teams](https://github.com/becharabechara/open-webui-teams) | 1 |  | :heavy_check_mark: |  | 2026-05-04 11:16:22+00:00 |
 | 382 | [beckolson/mytest](https://github.com/beckolson/mytest) | 0 | :heavy_check_mark: |  |  | 2021-02-23 19:45:54+00:00 |
 | 383 | [beeware/briefcase](https://github.com/beeware/briefcase) | 3379 |  | :heavy_check_mark: |  | 2026-12-08 05:14:13+00:00 |
@@ -426,7 +426,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 411 | [cailmdaley/unions-bmodes-mystra](https://github.com/cailmdaley/unions-bmodes-mystra) | 0 |  | :heavy_check_mark: |  | 2026-12-02 10:21:36+00:00 |
 | 412 | [camel-ai/owl](https://github.com/camel-ai/owl) | 20202 |  | :heavy_check_mark: |  | 2026-12-07 12:46:09+00:00 |
 | 413 | [candleindark/*](https://github.com/candleindark) [(2)](READMEs/candleindark.md) | [0](READMEs/candleindark.md) | [:heavy_check_mark: (2)](READMEs/candleindark.md) |  |  | 2026-05-09 00:02:29+00:00 |
-| 414 | [canlab/CanlabCore](https://github.com/canlab/CanlabCore) | 173 |  | :heavy_check_mark: |  | 2026-12-04 22:33:23+00:00 |
+| 414 | [canlab/CanlabCore](https://github.com/canlab/CanlabCore) | 173 |  | :heavy_check_mark: |  | 2026-12-19 11:51:59+00:00 |
 | 415 | [casus/esa-hubble-picture-of-the-week.tutorial](https://github.com/casus/esa-hubble-picture-of-the-week.tutorial) | 1 |  | :heavy_check_mark: |  | 2026-10-06 14:05:11+00:00 |
 | 416 | [catalystneuro/neuroconv](https://github.com/catalystneuro/neuroconv) | 82 |  | :heavy_check_mark: |  | 2026-12-08 16:38:43+00:00 |
 | 417 | [cbogart/*](https://github.com/cbogart) [(2)](READMEs/cbogart.md) | [0](READMEs/cbogart.md) | [:heavy_check_mark: (2)](READMEs/cbogart.md) | [:heavy_check_mark: (2)](READMEs/cbogart.md) |  | 2023-07-01 16:03:05+00:00 |
@@ -463,7 +463,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 448 | [containers/image](https://github.com/containers/image) | 966 |  | :heavy_check_mark: |  | 2025-09-02 20:22:35+00:00 |
 | 449 | [coreinfrastructure/best-practices-badge](https://github.com/coreinfrastructure/best-practices-badge) | 1384 |  | :heavy_check_mark: |  | 2026-12-08 05:05:36+00:00 |
 | 450 | [cortex-lab/phy](https://github.com/cortex-lab/phy) | 438 |  | :heavy_check_mark: |  | 2026-12-11 20:18:37+00:00 |
-| 451 | [courtois-neuromod/*](https://github.com/courtois-neuromod) [(121)](READMEs/courtois-neuromod.md) | [155](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (85)](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (56)](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (34)](READMEs/courtois-neuromod.md) | 2026-12-15 00:34:03+00:00 |
+| 451 | [courtois-neuromod/*](https://github.com/courtois-neuromod) [(121)](READMEs/courtois-neuromod.md) | [155](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (85)](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (56)](READMEs/courtois-neuromod.md) | [:heavy_check_mark: (34)](READMEs/courtois-neuromod.md) | 2026-12-16 21:42:32+00:00 |
 | 452 | [cpp-lln-lab/*](https://github.com/cpp-lln-lab) [(4)](READMEs/cpp-lln-lab.md) | [7](READMEs/cpp-lln-lab.md) | [:heavy_check_mark: (4)](READMEs/cpp-lln-lab.md) |  |  | 2026-11-19 14:58:30+00:00 |
 | 453 | [cramerjulian21c/AIDAqc_julian](https://github.com/cramerjulian21c/AIDAqc_julian) | 0 | :heavy_check_mark: |  |  | 2026-10-21 15:38:13+00:00 |
 | 454 | [cryo-data/*](https://github.com/cryo-data) [(16)](READMEs/cryo-data.md) | [7](READMEs/cryo-data.md) | [:heavy_check_mark: (16)](READMEs/cryo-data.md) | [:heavy_check_mark: (2)](READMEs/cryo-data.md) |  | 2022-06-03 16:14:12+00:00 |
@@ -705,7 +705,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 690 | [madboy1319/Zero](https://github.com/madboy1319/Zero) | 0 |  | :heavy_check_mark: |  | 2026-04-15 12:13:21+00:00 |
 | 691 | [maelleF/compute_canada_tuto](https://github.com/maelleF/compute_canada_tuto) | 0 | :heavy_check_mark: |  |  | 2020-10-06 12:17:36+00:00 |
 | 692 | [magic-wormhole/magic-wormhole](https://github.com/magic-wormhole/magic-wormhole) | 23149 |  | :heavy_check_mark: |  | 2026-12-09 18:52:43+00:00 |
-| 693 | [magland/*](https://github.com/magland) [(4)](READMEs/magland.md) | [4](READMEs/magland.md) |  | [:heavy_check_mark: (4)](READMEs/magland.md) |  | 2026-12-01 07:07:33+00:00 |
+| 693 | [magland/*](https://github.com/magland) [(4)](READMEs/magland.md) | [4](READMEs/magland.md) |  | [:heavy_check_mark: (4)](READMEs/magland.md) |  | 2026-12-09 08:59:07+00:00 |
 | 694 | [makeplane/plane](https://github.com/makeplane/plane) | 64194 |  | :heavy_check_mark: |  | 2026-12-13 08:06:41+00:00 |
 | 695 | [malikwirin/datalad-nix](https://github.com/malikwirin/datalad-nix) | 1 |  | :heavy_check_mark: |  | 2025-06-01 13:47:37+00:00 |
 | 696 | [manelis-lab/myelin-paper-NICL2021](https://github.com/manelis-lab/myelin-paper-NICL2021) | 0 | :heavy_check_mark: |  |  | 2021-08-26 17:22:26+00:00 |
@@ -770,7 +770,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 755 | [nbirnel/who-owns-the-housing](https://github.com/nbirnel/who-owns-the-housing) | 0 |  | :heavy_check_mark: |  | 2025-05-30 19:07:06+00:00 |
 | 756 | [nebius/soperator](https://github.com/nebius/soperator) | 475 |  | :heavy_check_mark: |  | 2026-12-11 17:48:06+00:00 |
 | 757 | [nektos/act](https://github.com/nektos/act) | 72948 |  | :heavy_check_mark: |  | 2026-12-01 02:15:42+00:00 |
-| 758 | [nemarDatasets/*](https://github.com/nemarDatasets) [(1335)](READMEs/nemarDatasets.md) | [36](READMEs/nemarDatasets.md) | [:heavy_check_mark: (1335)](READMEs/nemarDatasets.md) |  |  | 2026-12-19 09:12:11+00:00 |
+| 758 | [nemarDatasets/*](https://github.com/nemarDatasets) [(1346)](READMEs/nemarDatasets.md) | [36](READMEs/nemarDatasets.md) | [:heavy_check_mark: (1346)](READMEs/nemarDatasets.md) |  |  | 2026-12-20 11:58:59+00:00 |
 | 759 | [neronain/open-webui](https://github.com/neronain/open-webui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 13:50:23+00:00 |
 | 760 | [nesar-ai-assistant/lz-dark-sector-bridge](https://github.com/nesar-ai-assistant/lz-dark-sector-bridge) | 0 |  | :heavy_check_mark: |  | 2026-11-16 20:46:36+00:00 |
 | 761 | [netbox-community/netbox](https://github.com/netbox-community/netbox) | 22098 |  | :heavy_check_mark: |  | 2026-12-14 23:22:17+00:00 |
@@ -779,7 +779,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 764 | [networkx/networkx](https://github.com/networkx/networkx) | 17460 |  | :heavy_check_mark: |  | 2026-12-14 20:25:04+00:00 |
 | 765 | [neuralcoreorg/webui](https://github.com/neuralcoreorg/webui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 23:43:44+00:00 |
 | 766 | [neurdylab/physai](https://github.com/neurdylab/physai) | 1 |  | :heavy_check_mark: |  | 2026-01-27 22:24:32+00:00 |
-| 767 | [neurobagel/*](https://github.com/neurobagel) [(3)](READMEs/neurobagel.md) | [32](READMEs/neurobagel.md) |  | [:heavy_check_mark: (3)](READMEs/neurobagel.md) |  | 2026-12-08 17:25:39+00:00 |
+| 767 | [neurobagel/*](https://github.com/neurobagel) [(3)](READMEs/neurobagel.md) | [32](READMEs/neurobagel.md) |  | [:heavy_check_mark: (3)](READMEs/neurobagel.md) |  | 2026-12-19 10:17:00+00:00 |
 | 768 | [neuroboros/neuroboros](https://github.com/neuroboros/neuroboros) | 18 |  | :heavy_check_mark: |  | 2026-11-15 04:30:18+00:00 |
 | 769 | [neurodesk/neurodesktop](https://github.com/neurodesk/neurodesktop) | 73 |  | :heavy_check_mark: |  | 2026-12-16 00:23:44+00:00 |
 | 770 | [neuroinformatics-unit/*](https://github.com/neuroinformatics-unit) [(3)](READMEs/neuroinformatics-unit.md) | [436](READMEs/neuroinformatics-unit.md) |  | [:heavy_check_mark: (3)](READMEs/neuroinformatics-unit.md) |  | 2026-12-14 11:26:47+00:00 |
@@ -799,7 +799,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 784 | [nilearn/nilearn](https://github.com/nilearn/nilearn) | 1465 |  | :heavy_check_mark: |  | 2026-12-15 14:04:06+00:00 |
 | 785 | [nipraxis/textbook](https://github.com/nipraxis/textbook) | 17 |  | :heavy_check_mark: |  | 2023-09-17 23:11:14+00:00 |
 | 786 | [nipreps-data/*](https://github.com/nipreps-data) [(26)](READMEs/nipreps-data.md) | [1](READMEs/nipreps-data.md) | [:heavy_check_mark: (25)](READMEs/nipreps-data.md) | [:heavy_check_mark: (3)](READMEs/nipreps-data.md) |  | 2026-11-22 15:26:12+00:00 |
-| 787 | [nipreps/*](https://github.com/nipreps) [(11)](READMEs/nipreps.md) | [1546](READMEs/nipreps.md) |  | [:heavy_check_mark: (11)](READMEs/nipreps.md) |  | 2026-12-12 07:21:50+00:00 |
+| 787 | [nipreps/*](https://github.com/nipreps) [(11)](READMEs/nipreps.md) | [1546](READMEs/nipreps.md) |  | [:heavy_check_mark: (11)](READMEs/nipreps.md) |  | 2026-12-13 14:00:25+00:00 |
 | 788 | [nipy/*](https://github.com/nipy) [(6)](READMEs/nipy.md) | [2238](READMEs/nipy.md) | [:heavy_check_mark: (1)](READMEs/nipy.md) | [:heavy_check_mark: (6)](READMEs/nipy.md) |  | 2026-12-14 18:47:27+00:00 |
 | 789 | [nirajs2552/*](https://github.com/nirajs2552) [(2)](READMEs/nirajs2552.md) | [0](READMEs/nirajs2552.md) |  | [:heavy_check_mark: (2)](READMEs/nirajs2552.md) |  | 2026-01-02 08:29:18+00:00 |
 | 790 | [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77328 |  | :heavy_check_mark: |  | 2025-05-27 20:05:19+00:00 |
@@ -819,7 +819,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 804 | [onepointconsulting/nanobot](https://github.com/onepointconsulting/nanobot) | 0 |  | :heavy_check_mark: |  | 2026-04-28 08:04:47+00:00 |
 | 805 | [open-cogsci/OpenSesame](https://github.com/open-cogsci/OpenSesame) | 285 |  | :heavy_check_mark: |  | 2026-12-01 14:52:15+00:00 |
 | 806 | [open-ephys-plugins/nwb-zarr-format](https://github.com/open-ephys-plugins/nwb-zarr-format) | 0 |  | :heavy_check_mark: |  | 2023-07-17 22:27:02+00:00 |
-| 807 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160464 |  | :heavy_check_mark: |  | 2026-12-07 18:56:47+00:00 |
+| 807 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161564 |  | :heavy_check_mark: |  | 2026-12-19 12:00:52+00:00 |
 | 808 | [openMetadataInitiative/*](https://github.com/openMetadataInitiative) [(2)](READMEs/openMetadataInitiative.md) | [11](READMEs/openMetadataInitiative.md) |  | [:heavy_check_mark: (2)](READMEs/openMetadataInitiative.md) |  | 2026-11-30 10:53:03+00:00 |
 | 809 | [openSUSE/snapper](https://github.com/openSUSE/snapper) | 1198 |  | :heavy_check_mark: |  | 2026-12-10 18:14:09+00:00 |
 | 810 | [opening-hours/opening_hours.js](https://github.com/opening-hours/opening_hours.js) | 258 |  | :heavy_check_mark: |  | 2026-12-15 00:45:42+00:00 |
@@ -859,7 +859,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 844 | [progtw/midtermproject](https://github.com/progtw/midtermproject) | 0 |  | :heavy_check_mark: | :heavy_check_mark: | 2022-07-08 17:20:35+00:00 |
 | 845 | [protontypes/LibreSelery](https://github.com/protontypes/LibreSelery) | 125 |  | :heavy_check_mark: |  | 2022-08-27 21:17:21+00:00 |
 | 846 | [psadil/ds005256](https://github.com/psadil/ds005256) | 0 | :heavy_check_mark: |  |  | 2025-11-24 23:11:09+00:00 |
-| 847 | [psych-ds/*](https://github.com/psych-ds) [(3)](READMEs/psych-ds.md) | [106](READMEs/psych-ds.md) |  | [:heavy_check_mark: (3)](READMEs/psych-ds.md) |  | 2026-11-25 15:53:52+00:00 |
+| 847 | [psych-ds/*](https://github.com/psych-ds) [(3)](READMEs/psych-ds.md) | [106](READMEs/psych-ds.md) |  | [:heavy_check_mark: (3)](READMEs/psych-ds.md) |  | 2026-12-09 21:10:57+00:00 |
 | 848 | [py-why/causal-learn](https://github.com/py-why/causal-learn) | 1736 |  | :heavy_check_mark: |  | 2026-11-27 10:05:56+00:00 |
 | 849 | [pynapple-org/pynapple](https://github.com/pynapple-org/pynapple) | 383 |  | :heavy_check_mark: |  | 2026-12-12 11:37:32+00:00 |
 | 850 | [pyout/pyout](https://github.com/pyout/pyout) | 4 |  | :heavy_check_mark: |  | 2025-02-22 15:10:34+00:00 |
@@ -986,7 +986,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 971 | [uncrumblethecode/Crumble-Ai](https://github.com/uncrumblethecode/Crumble-Ai) | 0 |  | :heavy_check_mark: |  | 2025-08-04 06:38:38+00:00 |
 | 972 | [utrawal9185-cmd/nanobot](https://github.com/utrawal9185-cmd/nanobot) | 0 |  | :heavy_check_mark: |  | 2026-08-06 09:47:06+00:00 |
 | 973 | [uxiun/reveal.js](https://github.com/uxiun/reveal.js) | 0 |  | :heavy_check_mark: |  | 2025-07-01 08:37:10+00:00 |
-| 974 | [v4l2loopback/v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) | 4287 |  | :heavy_check_mark: |  | 2026-12-03 11:53:28+00:00 |
+| 974 | [v4l2loopback/v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) | 4295 |  | :heavy_check_mark: |  | 2026-12-03 11:53:28+00:00 |
 | 975 | [valdezm/*](https://github.com/valdezm) [(2)](READMEs/valdezm.md) | [1](READMEs/valdezm.md) |  | [:heavy_check_mark: (2)](READMEs/valdezm.md) |  | 2025-05-13 06:15:18+00:00 |
 | 976 | [valosekj/ohbm2020-posters](https://github.com/valosekj/ohbm2020-posters) | 0 | :heavy_check_mark: |  |  | 2020-07-01 08:11:54+00:00 |
 | 977 | [vandermeerlab/labs--mvdm](https://github.com/vandermeerlab/labs--mvdm) | 0 | :heavy_check_mark: |  |  | 2020-07-06 21:01:12+00:00 |
@@ -1068,7 +1068,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 3 | [christian-monch/*](https://github.com/christian-monch) [(4)](READMEs/christian-monch.md) | [1](READMEs/christian-monch.md) | [:heavy_check_mark: (3)](READMEs/christian-monch.md) | [:heavy_check_mark: (2)](READMEs/christian-monch.md) |  | 2026-11-19 12:09:52+00:00 |
 | 4 | [con/*](https://github.com/con) [(29)](READMEs/con.md) | [153](READMEs/con.md) | [:heavy_check_mark: (2)](READMEs/con.md) | [:heavy_check_mark: (29)](READMEs/con.md) |  | 2026-12-18 15:11:37+00:00 |
 | 5 | [dandi-containers/pynwb-mpi](https://github.com/dandi-containers/pynwb-mpi) | 0 |  | :heavy_check_mark: |  | 2019-10-20 21:58:30+00:00 |
-| 6 | [dandi/*](https://github.com/dandi) [(25)](READMEs/dandi.md) | [120](READMEs/dandi.md) | [:heavy_check_mark: (5)](READMEs/dandi.md) | [:heavy_check_mark: (23)](READMEs/dandi.md) |  | 2026-12-12 07:07:03+00:00 |
+| 6 | [dandi/*](https://github.com/dandi) [(25)](READMEs/dandi.md) | [120](READMEs/dandi.md) | [:heavy_check_mark: (5)](READMEs/dandi.md) | [:heavy_check_mark: (23)](READMEs/dandi.md) |  | 2026-12-16 05:51:16+00:00 |
 | 7 | [dandisets/*](https://github.com/dandisets) [(1005)](READMEs/dandisets.md) | [19](READMEs/dandisets.md) | [:heavy_check_mark: (1005)](READMEs/dandisets.md) | [:heavy_check_mark: (1)](READMEs/dandisets.md) |  | 2026-12-17 16:14:33+00:00 |
 | 8 | [dandizarrs/*](https://github.com/dandizarrs) [(5447)](READMEs/dandizarrs.md) | [10](READMEs/dandizarrs.md) | [:heavy_check_mark: (5447)](READMEs/dandizarrs.md) |  |  | 2026-12-16 04:46:24+00:00 |
 | 9 | [datalad-collection-1/*](https://github.com/datalad-collection-1) [(6)](READMEs/datalad-collection-1.md) | [1](READMEs/datalad-collection-1.md) | [:heavy_check_mark: (6)](READMEs/datalad-collection-1.md) |  |  | 2018-12-04 19:09:16+00:00 |
@@ -1083,7 +1083,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 18 | [neurodebian/*](https://github.com/neurodebian) [(3)](READMEs/neurodebian.md) | [110](READMEs/neurodebian.md) |  | [:heavy_check_mark: (3)](READMEs/neurodebian.md) |  | 2026-08-04 18:55:30+00:00 |
 | 19 | [proj-nuisance/*](https://github.com/proj-nuisance) [(3)](READMEs/proj-nuisance.md) | [1](READMEs/proj-nuisance.md) | [:heavy_check_mark: (3)](READMEs/proj-nuisance.md) | [:heavy_check_mark: (2)](READMEs/proj-nuisance.md) |  | 2020-12-04 01:43:37+00:00 |
 | 20 | [psychoinformatics-de/*](https://github.com/psychoinformatics-de) [(36)](READMEs/psychoinformatics-de.md) | [100](READMEs/psychoinformatics-de.md) | [:heavy_check_mark: (25)](READMEs/psychoinformatics-de.md) | [:heavy_check_mark: (20)](READMEs/psychoinformatics-de.md) | [:heavy_check_mark: (3)](READMEs/psychoinformatics-de.md) | 2026-12-09 05:46:06+00:00 |
-| 21 | [yarikoptic/*](https://github.com/yarikoptic) [(49)](READMEs/yarikoptic.md) | [11](READMEs/yarikoptic.md) | [:heavy_check_mark: (43)](READMEs/yarikoptic.md) | [:heavy_check_mark: (16)](READMEs/yarikoptic.md) | [:heavy_check_mark: (1)](READMEs/yarikoptic.md) | 2026-12-14 21:51:09+00:00 |
+| 21 | [yarikoptic/*](https://github.com/yarikoptic) [(49)](READMEs/yarikoptic.md) | [11](READMEs/yarikoptic.md) | [:heavy_check_mark: (43)](READMEs/yarikoptic.md) | [:heavy_check_mark: (16)](READMEs/yarikoptic.md) | [:heavy_check_mark: (1)](READMEs/yarikoptic.md) | 2026-12-20 11:27:22+00:00 |
 
 ## Gone
 | # | Repository (308) | Stars (45) | Dataset (80) | `run` (231) | `containers-run` (2) | Last Modified |

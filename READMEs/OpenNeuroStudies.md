@@ -1,7 +1,7 @@
 ## Active
-| # | Repository (34) | Stars (3) | Dataset | `run` (34) | `containers-run` | Last Modified |
+| # | Repository (34) | Stars (4) | Dataset | `run` (34) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [OpenNeuroStudies/OpenNeuroStudies](https://github.com/OpenNeuroStudies/OpenNeuroStudies) | 3 |  | :heavy_check_mark: |  | 2026-09-16 04:46:26+00:00 |
+| 1 | [OpenNeuroStudies/OpenNeuroStudies](https://github.com/OpenNeuroStudies/OpenNeuroStudies) | 4 |  | :heavy_check_mark: |  | 2026-09-16 04:46:26+00:00 |
 | 2 | [OpenNeuroStudies/study-ds000001](https://github.com/OpenNeuroStudies/study-ds000001) | 0 |  | :heavy_check_mark: |  | 2026-09-16 04:45:06+00:00 |
 | 3 | [OpenNeuroStudies/study-ds000030](https://github.com/OpenNeuroStudies/study-ds000030) | 0 |  | :heavy_check_mark: |  | 2026-09-16 04:45:08+00:00 |
 | 4 | [OpenNeuroStudies/study-ds000113](https://github.com/OpenNeuroStudies/study-ds000113) | 0 |  | :heavy_check_mark: |  | 2026-09-16 04:45:09+00:00 |
