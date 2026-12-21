@@ -1,7 +1,7 @@
 ## Active
-| # | Repository (1) | Stars (877) | Dataset | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (1) | Stars (876) | Dataset | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [bacalhau-project/bacalhau](https://github.com/bacalhau-project/bacalhau) | 877 |  | :heavy_check_mark: |  | 2026-12-06 23:10:32+00:00 |
+| 1 | [bacalhau-project/bacalhau](https://github.com/bacalhau-project/bacalhau) | 876 |  | :heavy_check_mark: |  | 2026-12-20 08:18:26+00:00 |
 
 ## Gone
 | # | Repository (1) | Stars (7) | Dataset | `run` (1) | `containers-run` | Last Modified |
