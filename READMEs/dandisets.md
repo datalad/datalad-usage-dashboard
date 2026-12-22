@@ -23,10 +23,10 @@
 | 20 | [dandisets/000023](https://github.com/dandisets/000023) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:18+00:00 |
 | 21 | [dandisets/000024](https://github.com/dandisets/000024) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:14+00:00 |
 | 22 | [dandisets/000025](https://github.com/dandisets/000025) | 0 | :heavy_check_mark: |  |  | 2026-04-15 14:02:18+00:00 |
-| 23 | [dandisets/000026](https://github.com/dandisets/000026) | 1 | :heavy_check_mark: |  |  | 2026-11-20 23:14:12+00:00 |
+| 23 | [dandisets/000026](https://github.com/dandisets/000026) | 1 | :heavy_check_mark: |  |  | 2026-12-16 00:49:15+00:00 |
 | 24 | [dandisets/000027](https://github.com/dandisets/000027) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:16+00:00 |
 | 25 | [dandisets/000028](https://github.com/dandisets/000028) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:17+00:00 |
-| 26 | [dandisets/000029](https://github.com/dandisets/000029) | 0 | :heavy_check_mark: |  |  | 2026-11-02 18:30:24+00:00 |
+| 26 | [dandisets/000029](https://github.com/dandisets/000029) | 0 | :heavy_check_mark: |  |  | 2026-12-11 19:45:37+00:00 |
 | 27 | [dandisets/000030](https://github.com/dandisets/000030) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:19+00:00 |
 | 28 | [dandisets/000031](https://github.com/dandisets/000031) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:20+00:00 |
 | 29 | [dandisets/000033](https://github.com/dandisets/000033) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:04:22+00:00 |
@@ -60,7 +60,7 @@
 | 57 | [dandisets/000063](https://github.com/dandisets/000063) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:02+00:00 |
 | 58 | [dandisets/000064](https://github.com/dandisets/000064) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:04+00:00 |
 | 59 | [dandisets/000065](https://github.com/dandisets/000065) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:04+00:00 |
-| 60 | [dandisets/000066](https://github.com/dandisets/000066) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:06+00:00 |
+| 60 | [dandisets/000066](https://github.com/dandisets/000066) | 0 | :heavy_check_mark: |  |  | 2026-12-16 04:47:03+00:00 |
 | 61 | [dandisets/000067](https://github.com/dandisets/000067) | 0 | :heavy_check_mark: |  |  | 2026-11-06 20:15:26+00:00 |
 | 62 | [dandisets/000068](https://github.com/dandisets/000068) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:10+00:00 |
 | 63 | [dandisets/000070](https://github.com/dandisets/000070) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:00:25+00:00 |
@@ -79,7 +79,7 @@
 | 76 | [dandisets/000117](https://github.com/dandisets/000117) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:22+00:00 |
 | 77 | [dandisets/000118](https://github.com/dandisets/000118) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:23+00:00 |
 | 78 | [dandisets/000120](https://github.com/dandisets/000120) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:23+00:00 |
-| 79 | [dandisets/000121](https://github.com/dandisets/000121) | 0 | :heavy_check_mark: |  |  | 2026-05-28 10:15:32+00:00 |
+| 79 | [dandisets/000121](https://github.com/dandisets/000121) | 0 | :heavy_check_mark: |  |  | 2026-12-09 05:22:08+00:00 |
 | 80 | [dandisets/000122](https://github.com/dandisets/000122) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:25+00:00 |
 | 81 | [dandisets/000125](https://github.com/dandisets/000125) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:27+00:00 |
 | 82 | [dandisets/000126](https://github.com/dandisets/000126) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:05:28+00:00 |
@@ -161,7 +161,7 @@
 | 158 | [dandisets/000237](https://github.com/dandisets/000237) | 0 | :heavy_check_mark: |  |  | 2026-10-08 12:41:29+00:00 |
 | 159 | [dandisets/000238](https://github.com/dandisets/000238) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:07:24+00:00 |
 | 160 | [dandisets/000239](https://github.com/dandisets/000239) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:30:40+00:00 |
-| 161 | [dandisets/000243](https://github.com/dandisets/000243) | 0 | :heavy_check_mark: |  |  | 2026-10-08 03:46:34+00:00 |
+| 161 | [dandisets/000243](https://github.com/dandisets/000243) | 0 | :heavy_check_mark: |  |  | 2026-12-16 04:46:39+00:00 |
 | 162 | [dandisets/000244](https://github.com/dandisets/000244) | 0 | :heavy_check_mark: |  |  | 2026-09-09 15:30:38+00:00 |
 | 163 | [dandisets/000245](https://github.com/dandisets/000245) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:07:29+00:00 |
 | 164 | [dandisets/000246](https://github.com/dandisets/000246) | 0 | :heavy_check_mark: |  |  | 2026-12-04 19:46:03+00:00 |
@@ -954,7 +954,7 @@
 | 951 | [dandisets/002052](https://github.com/dandisets/002052) | 0 | :heavy_check_mark: |  |  | 2026-11-16 21:16:06+00:00 |
 | 952 | [dandisets/002053](https://github.com/dandisets/002053) | 0 | :heavy_check_mark: |  |  | 2026-11-10 16:32:32+00:00 |
 | 953 | [dandisets/002054](https://github.com/dandisets/002054) | 0 | :heavy_check_mark: |  |  | 2026-11-11 00:01:35+00:00 |
-| 954 | [dandisets/002055](https://github.com/dandisets/002055) | 0 | :heavy_check_mark: |  |  | 2026-11-12 06:11:57+00:00 |
+| 954 | [dandisets/002055](https://github.com/dandisets/002055) | 0 | :heavy_check_mark: |  |  | 2026-12-14 12:33:00+00:00 |
 | 955 | [dandisets/002056](https://github.com/dandisets/002056) | 0 | :heavy_check_mark: |  |  | 2026-11-13 15:48:27+00:00 |
 | 956 | [dandisets/002057](https://github.com/dandisets/002057) | 0 | :heavy_check_mark: |  |  | 2026-11-13 02:15:58+00:00 |
 | 957 | [dandisets/002058](https://github.com/dandisets/002058) | 0 | :heavy_check_mark: |  |  | 2026-12-04 19:47:09+00:00 |
