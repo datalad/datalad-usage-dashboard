@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (982) | Stars (18) | Dataset (982) | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (987) | Stars (18) | Dataset (987) | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [dandisets/000003](https://github.com/dandisets/000003) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:45:26+00:00 |
 | 2 | [dandisets/000004](https://github.com/dandisets/000004) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:22:27+00:00 |
@@ -838,7 +838,7 @@
 | 835 | [dandisets/001836](https://github.com/dandisets/001836) | 0 | :heavy_check_mark: |  |  | 2026-10-30 05:32:29+00:00 |
 | 836 | [dandisets/001837](https://github.com/dandisets/001837) | 0 | :heavy_check_mark: |  |  | 2026-05-11 00:04:16+00:00 |
 | 837 | [dandisets/001838](https://github.com/dandisets/001838) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:56:02+00:00 |
-| 838 | [dandisets/001839](https://github.com/dandisets/001839) | 0 | :heavy_check_mark: |  |  | 2026-12-11 22:01:12+00:00 |
+| 838 | [dandisets/001839](https://github.com/dandisets/001839) | 0 | :heavy_check_mark: |  |  | 2026-12-15 19:18:56+00:00 |
 | 839 | [dandisets/001840](https://github.com/dandisets/001840) | 0 | :heavy_check_mark: |  |  | 2026-05-13 07:04:36+00:00 |
 | 840 | [dandisets/001841](https://github.com/dandisets/001841) | 0 | :heavy_check_mark: |  |  | 2026-05-15 21:08:42+00:00 |
 | 841 | [dandisets/001842](https://github.com/dandisets/001842) | 0 | :heavy_check_mark: |  |  | 2026-05-13 17:04:22+00:00 |
@@ -978,11 +978,16 @@
 | 975 | [dandisets/002170](https://github.com/dandisets/002170) | 0 | :heavy_check_mark: |  |  | 2026-12-08 23:54:01+00:00 |
 | 976 | [dandisets/002172](https://github.com/dandisets/002172) | 0 | :heavy_check_mark: |  |  | 2026-12-10 00:16:12+00:00 |
 | 977 | [dandisets/002173](https://github.com/dandisets/002173) | 0 | :heavy_check_mark: |  |  | 2026-12-11 21:16:09+00:00 |
-| 978 | [dandisets/002174](https://github.com/dandisets/002174) | 0 | :heavy_check_mark: |  |  | 2026-12-12 20:29:47+00:00 |
+| 978 | [dandisets/002174](https://github.com/dandisets/002174) | 0 | :heavy_check_mark: |  |  | 2026-12-13 03:01:53+00:00 |
 | 979 | [dandisets/002175](https://github.com/dandisets/002175) | 0 | :heavy_check_mark: |  |  | 2026-12-15 00:47:29+00:00 |
-| 980 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
-| 981 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
-| 982 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
+| 980 | [dandisets/002179](https://github.com/dandisets/002179) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:42:45+00:00 |
+| 981 | [dandisets/002180](https://github.com/dandisets/002180) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:41:55+00:00 |
+| 982 | [dandisets/002181](https://github.com/dandisets/002181) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:46:20+00:00 |
+| 983 | [dandisets/002182](https://github.com/dandisets/002182) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:43:08+00:00 |
+| 984 | [dandisets/002184](https://github.com/dandisets/002184) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:44:12+00:00 |
+| 985 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
+| 986 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
+| 987 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
 
 ## Gone
 | # | Repository (23) | Stars (1) | Dataset (23) | `run` | `containers-run` | Last Modified |
