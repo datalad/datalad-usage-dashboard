@@ -6,14 +6,14 @@
 | 3 | [dandi/dandi-api-webshots](https://github.com/dandi/dandi-api-webshots) | 0 | :heavy_check_mark: | :heavy_check_mark: |  | 2023-09-27 12:53:14+00:00 |
 | 4 | [dandi/dandi-api-webshots-staging](https://github.com/dandi/dandi-api-webshots-staging) | 0 | :heavy_check_mark: |  |  | 2021-12-20 08:47:12+00:00 |
 | 5 | [dandi/dandi-archive](https://github.com/dandi/dandi-archive) | 26 |  | :heavy_check_mark: |  | 2026-12-22 10:12:21+00:00 |
-| 6 | [dandi/dandi-bib](https://github.com/dandi/dandi-bib) | 0 |  | :heavy_check_mark: |  | 2026-12-12 03:57:38+00:00 |
+| 6 | [dandi/dandi-bib](https://github.com/dandi/dandi-bib) | 0 |  | :heavy_check_mark: |  | 2026-12-26 05:12:06+00:00 |
 | 7 | [dandi/dandi-cli](https://github.com/dandi/dandi-cli) | 30 |  | :heavy_check_mark: |  | 2026-12-22 07:00:26+00:00 |
 | 8 | [dandi/dandi-hub](https://github.com/dandi/dandi-hub) | 12 |  | :heavy_check_mark: |  | 2026-08-12 20:49:46+00:00 |
 | 9 | [dandi/dandi-schema](https://github.com/dandi/dandi-schema) | 7 |  | :heavy_check_mark: |  | 2026-12-21 22:41:50+00:00 |
 | 10 | [dandi/dandiarchive-bucket-top](https://github.com/dandi/dandiarchive-bucket-top) | 0 |  | :heavy_check_mark: |  | 2026-01-08 03:03:56+00:00 |
 | 11 | [dandi/dandisets](https://github.com/dandi/dandisets) | 14 | :heavy_check_mark: | :heavy_check_mark: |  | 2026-12-16 16:50:32+00:00 |
 | 12 | [dandi/dandisets-healthstatus](https://github.com/dandi/dandisets-healthstatus) | 0 |  | :heavy_check_mark: |  | 2025-11-24 14:16:34+00:00 |
-| 13 | [dandi/dandisets-linkml-status](https://github.com/dandi/dandisets-linkml-status) | 0 |  | :heavy_check_mark: |  | 2026-12-12 07:07:03+00:00 |
+| 13 | [dandi/dandisets-linkml-status](https://github.com/dandi/dandisets-linkml-status) | 0 |  | :heavy_check_mark: |  | 2026-12-26 07:05:37+00:00 |
 | 14 | [dandi/danditube](https://github.com/dandi/danditube) | 0 |  | :heavy_check_mark: |  | 2026-12-16 05:51:16+00:00 |
 | 15 | [dandi/example-notebooks](https://github.com/dandi/example-notebooks) | 10 |  | :heavy_check_mark: |  | 2026-12-21 06:49:31+00:00 |
 | 16 | [dandi/metadata-dumps](https://github.com/dandi/metadata-dumps) | 0 |  | :heavy_check_mark: |  | 2020-02-29 02:42:42+00:00 |

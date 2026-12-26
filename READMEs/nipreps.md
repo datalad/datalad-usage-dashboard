@@ -12,7 +12,7 @@
 | 9 | [nipreps/nireports](https://github.com/nipreps/nireports) | 13 |  | :heavy_check_mark: |  | 2026-12-13 14:00:25+00:00 |
 | 10 | [nipreps/niworkflows](https://github.com/nipreps/niworkflows) | 122 |  | :heavy_check_mark: |  | 2026-12-12 07:21:50+00:00 |
 | 11 | [nipreps/pixi-lock-action](https://github.com/nipreps/pixi-lock-action) | 0 |  | :heavy_check_mark: |  | 2026-12-08 20:48:17+00:00 |
-| 12 | [nipreps/sdcflows](https://github.com/nipreps/sdcflows) | 47 |  | :heavy_check_mark: |  | 2026-12-12 00:35:13+00:00 |
+| 12 | [nipreps/sdcflows](https://github.com/nipreps/sdcflows) | 47 |  | :heavy_check_mark: |  | 2026-12-17 23:13:30+00:00 |
 | 13 | [nipreps/smriprep](https://github.com/nipreps/smriprep) | 173 |  | :heavy_check_mark: |  | 2026-12-15 23:17:36+00:00 |
 
 ## Gone

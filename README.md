@@ -3,7 +3,7 @@
 This file is automatically updated using GitHub Actions workflows. It lists Git repositories discovered on GitHub and other hosts that either are [DataLad](https://www.datalad.org) datasets or else had `datalad run` used on them. Furthermore, the [`datalad-repos.json`](./datalad-repos.json) file in this repository is used by https://registry.datalad.org/ to provide up-to-date metadata for these repositories and support metadata-based searches.
 
 # Summary
-- [GitHub](#github): [6730](#in-the-wild) in the wild + [6801](#inner-circle) inner-circle + [312](#gone) gone
+- [GitHub](#github): [6774](#in-the-wild) in the wild + [6802](#inner-circle) inner-circle + [312](#gone) gone
 - [OSF](#osf): [211](#active) active + [83](#gone-1) gone
 - [GIN](#gin): [991](#active-1) active + [13](#gone-2) gone
 - [hub.datalad.org](#hubdataladorg): [4634](#active-2) active + [1](#gone-3) gone
@@ -11,7 +11,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 
 # GitHub
 ## In the wild
-| # | Repository (6730) | Stars (1275904) | Dataset (5349) | `run` (1694) | `containers-run` (197) | Last Modified |
+| # | Repository (6774) | Stars (1276486) | Dataset (5393) | `run` (1694) | `containers-run` (197) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [1234563782/Nexus](https://github.com/1234563782/Nexus) | 1 |  | :heavy_check_mark: |  | 2026-08-15 13:49:55+00:00 |
 | 2 | [12Rameshwar/Open-AI](https://github.com/12Rameshwar/Open-AI) | 0 |  | :heavy_check_mark: |  | 2025-08-18 14:26:30+00:00 |
@@ -169,7 +169,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 154 | [KevinWuWon/kevinwuwon.github.io](https://github.com/KevinWuWon/kevinwuwon.github.io) | 0 |  | :heavy_check_mark: |  | 2025-07-09 05:48:33+00:00 |
 | 155 | [KhangLuong314/quantum-dot-presentation](https://github.com/KhangLuong314/quantum-dot-presentation) | 0 |  | :heavy_check_mark: |  | 2025-05-08 16:02:12+00:00 |
 | 156 | [Khosilmurod/navi-chat](https://github.com/Khosilmurod/navi-chat) | 0 |  | :heavy_check_mark: |  | 2025-08-13 04:17:12+00:00 |
-| 157 | [Kron4ek/Conty](https://github.com/Kron4ek/Conty) | 1144 |  | :heavy_check_mark: |  | 2026-12-11 17:27:58+00:00 |
+| 157 | [Kron4ek/Conty](https://github.com/Kron4ek/Conty) | 1150 |  | :heavy_check_mark: |  | 2026-12-11 17:27:58+00:00 |
 | 158 | [KyleOfCanada/midtermproject](https://github.com/KyleOfCanada/midtermproject) | 0 |  | :heavy_check_mark: |  | 2025-06-16 13:33:46+00:00 |
 | 159 | [L0RD-ZER0/owui](https://github.com/L0RD-ZER0/owui) | 0 |  | :heavy_check_mark: |  | 2025-07-08 11:37:54+00:00 |
 | 160 | [LAAC-LSCP/*](https://github.com/LAAC-LSCP) [(6)](READMEs/LAAC-LSCP.md) | [2](READMEs/LAAC-LSCP.md) | [:heavy_check_mark: (5)](READMEs/LAAC-LSCP.md) | [:heavy_check_mark: (3)](READMEs/LAAC-LSCP.md) |  | 2026-06-19 08:41:43+00:00 |
@@ -280,7 +280,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 265 | [SagaSmithAI/SagaSmith-agent](https://github.com/SagaSmithAI/SagaSmith-agent) | 1 |  | :heavy_check_mark: |  | 2026-12-10 11:04:08+00:00 |
 | 266 | [SaiSandeepKantareddy/machinelearning-books](https://github.com/SaiSandeepKantareddy/machinelearning-books) | 0 | :heavy_check_mark: |  |  | 2018-07-16 15:59:48+00:00 |
 | 267 | [SamDoucet/fauseytrio-public-test](https://github.com/SamDoucet/fauseytrio-public-test) | 0 | :heavy_check_mark: |  |  | 2021-11-16 18:59:57+00:00 |
-| 268 | [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) | 1181 |  | :heavy_check_mark: |  | 2026-12-09 09:26:16+00:00 |
+| 268 | [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) | 1182 |  | :heavy_check_mark: |  | 2026-12-09 09:26:16+00:00 |
 | 269 | [Sberm/linux-agent](https://github.com/Sberm/linux-agent) | 0 |  | :heavy_check_mark: |  | 2025-04-27 23:35:54+00:00 |
 | 270 | [SebastianDeseke/ihk_presentation](https://github.com/SebastianDeseke/ihk_presentation) | 0 |  | :heavy_check_mark: |  | 2025-07-08 14:38:43+00:00 |
 | 271 | [ShijuPJohn/openwebui-test](https://github.com/ShijuPJohn/openwebui-test) | 0 |  | :heavy_check_mark: |  | 2025-06-07 09:25:46+00:00 |
@@ -477,7 +477,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 462 | [damienfrancois/dataladset](https://github.com/damienfrancois/dataladset) | 0 | :heavy_check_mark: |  |  | 2023-01-12 15:04:52+00:00 |
 | 463 | [darlingbud/my-nanobot](https://github.com/darlingbud/my-nanobot) | 0 |  | :heavy_check_mark: |  | 2026-04-13 05:44:24+00:00 |
 | 464 | [dartmouth-pbs/psyc161-wi19-srv](https://github.com/dartmouth-pbs/psyc161-wi19-srv) | 0 | :heavy_check_mark: |  |  | 2019-02-07 02:55:14+00:00 |
-| 465 | [datajoint/*](https://github.com/datajoint) [(3)](READMEs/datajoint.md) | [219](READMEs/datajoint.md) |  | [:heavy_check_mark: (3)](READMEs/datajoint.md) |  | 2026-12-12 01:00:33+00:00 |
+| 465 | [datajoint/*](https://github.com/datajoint) [(3)](READMEs/datajoint.md) | [219](READMEs/datajoint.md) |  | [:heavy_check_mark: (3)](READMEs/datajoint.md) |  | 2026-12-25 22:38:53+00:00 |
 | 466 | [datasets-mila/*](https://github.com/datasets-mila) [(351)](READMEs/datasets-mila.md) | [52](READMEs/datasets-mila.md) | [:heavy_check_mark: (211)](READMEs/datasets-mila.md) | [:heavy_check_mark: (346)](READMEs/datasets-mila.md) |  | 2025-04-14 17:10:28+00:00 |
 | 467 | [dattalab/moseq2-app](https://github.com/dattalab/moseq2-app) | 44 |  | :heavy_check_mark: |  | 2026-12-19 09:01:20+00:00 |
 | 468 | [dcasciotti/*](https://github.com/dcasciotti) [(3)](READMEs/dcasciotti.md) | [0](READMEs/dcasciotti.md) | [:heavy_check_mark: (3)](READMEs/dcasciotti.md) | [:heavy_check_mark: (3)](READMEs/dcasciotti.md) |  | 2022-06-15 13:46:02+00:00 |
@@ -506,7 +506,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 491 | [duyijinli/nanobot](https://github.com/duyijinli/nanobot) | 0 |  | :heavy_check_mark: |  | 2026-04-27 13:56:30+00:00 |
 | 492 | [dwoodward-0/LZLightCone](https://github.com/dwoodward-0/LZLightCone) | 0 |  | :heavy_check_mark: |  | 2026-11-20 03:04:01+00:00 |
 | 493 | [e-fortier/*](https://github.com/e-fortier) [(2)](READMEs/e-fortier.md) | [0](READMEs/e-fortier.md) | [:heavy_check_mark: (2)](READMEs/e-fortier.md) |  |  | 2026-11-10 18:50:16+00:00 |
-| 494 | [earth-mover/icechunk](https://github.com/earth-mover/icechunk) | 715 |  | :heavy_check_mark: |  | 2026-12-11 21:36:18+00:00 |
+| 494 | [earth-mover/icechunk](https://github.com/earth-mover/icechunk) | 718 |  | :heavy_check_mark: |  | 2026-12-24 17:26:21+00:00 |
 | 495 | [edenede2/bids_repo](https://github.com/edenede2/bids_repo) | 0 |  | :heavy_check_mark: |  | 2025-11-24 09:33:23+00:00 |
 | 496 | [effigies/*](https://github.com/effigies) [(10)](READMEs/effigies.md) | [2](READMEs/effigies.md) | [:heavy_check_mark: (7)](READMEs/effigies.md) | [:heavy_check_mark: (4)](READMEs/effigies.md) |  | 2026-12-14 13:54:49+00:00 |
 | 497 | [efiefiakbari/ds002799](https://github.com/efiefiakbari/ds002799) | 0 | :heavy_check_mark: |  |  | 2020-08-25 23:47:32+00:00 |
@@ -539,7 +539,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 524 | [fcerpe/*](https://github.com/fcerpe) [(2)](READMEs/fcerpe.md) | [0](READMEs/fcerpe.md) | [:heavy_check_mark: (2)](READMEs/fcerpe.md) |  |  | 2026-02-24 10:50:34+00:00 |
 | 525 | [featherwit525/Nanobot_Rag_MultiAgent](https://github.com/featherwit525/Nanobot_Rag_MultiAgent) | 0 |  | :heavy_check_mark: |  | 2026-04-23 08:05:41+00:00 |
 | 526 | [febri-13/modulLevel9TCPICT](https://github.com/febri-13/modulLevel9TCPICT) | 0 |  | :heavy_check_mark: |  | 2025-08-03 23:04:12+00:00 |
-| 527 | [fedbiomed/fedbiomed](https://github.com/fedbiomed/fedbiomed) | 92 |  | :heavy_check_mark: |  | 2026-12-11 14:48:00+00:00 |
+| 527 | [fedbiomed/fedbiomed](https://github.com/fedbiomed/fedbiomed) | 93 |  | :heavy_check_mark: |  | 2026-12-23 13:53:52+00:00 |
 | 528 | [feilong/tpl-onavg](https://github.com/feilong/tpl-onavg) | 15 | :heavy_check_mark: |  |  | 2024-02-08 18:59:55+00:00 |
 | 529 | [fffflllll/AgentHub](https://github.com/fffflllll/AgentHub) | 0 |  | :heavy_check_mark: |  | 2026-06-18 16:25:50+00:00 |
 | 530 | [ffsho/open-webui](https://github.com/ffsho/open-webui) | 0 |  | :heavy_check_mark: |  | 2025-08-24 13:03:09+00:00 |
@@ -564,13 +564,13 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 549 | [gdcc/*](https://github.com/gdcc) [(2)](READMEs/gdcc.md) | [114](READMEs/gdcc.md) |  | [:heavy_check_mark: (2)](READMEs/gdcc.md) |  | 2026-09-13 07:19:27+00:00 |
 | 550 | [gerbs66/slides1](https://github.com/gerbs66/slides1) | 0 |  | :heavy_check_mark: |  | 2025-09-05 13:47:04+00:00 |
 | 551 | [gies-ai-experiments/hackclaw](https://github.com/gies-ai-experiments/hackclaw) | 2 |  | :heavy_check_mark: |  | 2026-04-25 20:33:36+00:00 |
-| 552 | [gilesknap/gphotos-sync](https://github.com/gilesknap/gphotos-sync) | 2077 |  | :heavy_check_mark: |  | 2026-03-17 20:57:13+00:00 |
+| 552 | [gilesknap/gphotos-sync](https://github.com/gilesknap/gphotos-sync) | 2078 |  | :heavy_check_mark: |  | 2026-03-17 20:57:13+00:00 |
 | 553 | [gillet-thomas/nnUNet-wandb](https://github.com/gillet-thomas/nnUNet-wandb) | 1 |  | :heavy_check_mark: |  | 2024-10-17 08:48:01+00:00 |
 | 554 | [girder/girder](https://github.com/girder/girder) | 460 |  | :heavy_check_mark: |  | 2026-12-11 13:51:34+00:00 |
 | 555 | [git-annex-remote-rclone/git-annex-remote-rclone](https://github.com/git-annex-remote-rclone/git-annex-remote-rclone) | 198 |  | :heavy_check_mark: |  | 2026-06-20 22:15:55+00:00 |
 | 556 | [glatard/fmriprep-lts-images](https://github.com/glatard/fmriprep-lts-images) | 0 | :heavy_check_mark: |  |  | 2021-05-31 21:42:32+00:00 |
 | 557 | [goodtab/*](https://github.com/goodtab) [(2)](READMEs/goodtab.md) | [0](READMEs/goodtab.md) |  | [:heavy_check_mark: (2)](READMEs/goodtab.md) |  | 2025-07-29 10:10:53+00:00 |
-| 558 | [google/tensorstore](https://github.com/google/tensorstore) | 1557 |  | :heavy_check_mark: |  | 2026-12-11 20:32:50+00:00 |
+| 558 | [google/tensorstore](https://github.com/google/tensorstore) | 1557 |  | :heavy_check_mark: |  | 2026-12-15 17:04:46+00:00 |
 | 559 | [gparadis/*](https://github.com/gparadis) [(3)](READMEs/gparadis.md) | [0](READMEs/gparadis.md) |  | [:heavy_check_mark: (3)](READMEs/gparadis.md) |  | 2025-09-22 21:46:38+00:00 |
 | 560 | [grandjeanlab/*](https://github.com/grandjeanlab) [(2)](READMEs/grandjeanlab.md) | [1](READMEs/grandjeanlab.md) | [:heavy_check_mark: (1)](READMEs/grandjeanlab.md) | [:heavy_check_mark: (1)](READMEs/grandjeanlab.md) |  | 2025-05-30 07:29:03+00:00 |
 | 561 | [greentea-icecreme/probeinterface](https://github.com/greentea-icecreme/probeinterface) | 0 |  | :heavy_check_mark: |  | 2025-12-06 03:10:13+00:00 |
@@ -629,7 +629,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 614 | [jadynpark/emregPFC](https://github.com/jadynpark/emregPFC) | 0 | :heavy_check_mark: |  |  | 2020-08-24 18:45:20+00:00 |
 | 615 | [jairossaldanha/nano-bot-v2.0](https://github.com/jairossaldanha/nano-bot-v2.0) | 0 |  | :heavy_check_mark: |  | 2026-06-02 17:58:23+00:00 |
 | 616 | [janelia-flyem/dvid](https://github.com/janelia-flyem/dvid) | 204 |  | :heavy_check_mark: |  | 2026-12-12 22:44:02+00:00 |
-| 617 | [jannisborn/paperscraper](https://github.com/jannisborn/paperscraper) | 550 |  | :heavy_check_mark: |  | 2026-12-10 07:36:50+00:00 |
+| 617 | [jannisborn/paperscraper](https://github.com/jannisborn/paperscraper) | 553 |  | :heavy_check_mark: |  | 2026-12-10 07:36:50+00:00 |
 | 618 | [jasongallant/midtermproject](https://github.com/jasongallant/midtermproject) | 0 | :heavy_check_mark: | :heavy_check_mark: |  | 2021-07-01 02:44:53+00:00 |
 | 619 | [jasonpnnl/open-webui-public](https://github.com/jasonpnnl/open-webui-public) | 0 |  | :heavy_check_mark: |  | 2025-08-12 18:09:05+00:00 |
 | 620 | [jaykumar9022/quarterly-report-1](https://github.com/jaykumar9022/quarterly-report-1) | 0 |  | :heavy_check_mark: |  | 2025-08-08 05:32:56+00:00 |
@@ -705,7 +705,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 690 | [maelleF/compute_canada_tuto](https://github.com/maelleF/compute_canada_tuto) | 0 | :heavy_check_mark: |  |  | 2020-10-06 12:17:36+00:00 |
 | 691 | [magic-wormhole/magic-wormhole](https://github.com/magic-wormhole/magic-wormhole) | 23177 |  | :heavy_check_mark: |  | 2026-12-22 19:17:03+00:00 |
 | 692 | [magland/*](https://github.com/magland) [(4)](READMEs/magland.md) | [4](READMEs/magland.md) |  | [:heavy_check_mark: (4)](READMEs/magland.md) |  | 2026-12-09 08:59:07+00:00 |
-| 693 | [makeplane/plane](https://github.com/makeplane/plane) | 64194 |  | :heavy_check_mark: |  | 2026-12-13 08:06:41+00:00 |
+| 693 | [makeplane/plane](https://github.com/makeplane/plane) | 64700 |  | :heavy_check_mark: |  | 2026-12-25 18:59:42+00:00 |
 | 694 | [malikwirin/datalad-nix](https://github.com/malikwirin/datalad-nix) | 1 |  | :heavy_check_mark: |  | 2025-06-01 13:47:37+00:00 |
 | 695 | [manelis-lab/myelin-paper-NICL2021](https://github.com/manelis-lab/myelin-paper-NICL2021) | 0 | :heavy_check_mark: |  |  | 2021-08-26 17:22:26+00:00 |
 | 696 | [mangalakulal105/data-on-eks](https://github.com/mangalakulal105/data-on-eks) | 0 |  | :heavy_check_mark: |  | 2024-05-10 10:43:03+00:00 |
@@ -769,11 +769,11 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 754 | [nbirnel/who-owns-the-housing](https://github.com/nbirnel/who-owns-the-housing) | 0 |  | :heavy_check_mark: |  | 2025-05-30 19:07:06+00:00 |
 | 755 | [nebius/soperator](https://github.com/nebius/soperator) | 485 |  | :heavy_check_mark: |  | 2026-12-24 16:37:32+00:00 |
 | 756 | [nektos/act](https://github.com/nektos/act) | 72948 |  | :heavy_check_mark: |  | 2026-12-01 02:15:42+00:00 |
-| 757 | [nemarDatasets/*](https://github.com/nemarDatasets) [(1437)](READMEs/nemarDatasets.md) | [37](READMEs/nemarDatasets.md) | [:heavy_check_mark: (1437)](READMEs/nemarDatasets.md) |  |  | 2026-12-25 11:37:37+00:00 |
+| 757 | [nemarDatasets/*](https://github.com/nemarDatasets) [(1481)](READMEs/nemarDatasets.md) | [37](READMEs/nemarDatasets.md) | [:heavy_check_mark: (1481)](READMEs/nemarDatasets.md) |  |  | 2026-12-26 09:22:19+00:00 |
 | 758 | [neronain/open-webui](https://github.com/neronain/open-webui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 13:50:23+00:00 |
 | 759 | [nesar-ai-assistant/lz-dark-sector-bridge](https://github.com/nesar-ai-assistant/lz-dark-sector-bridge) | 0 |  | :heavy_check_mark: |  | 2026-11-16 20:46:36+00:00 |
 | 760 | [netbox-community/netbox](https://github.com/netbox-community/netbox) | 22098 |  | :heavy_check_mark: |  | 2026-12-14 23:22:17+00:00 |
-| 761 | [netinvent/command_runner](https://github.com/netinvent/command_runner) | 43 |  | :heavy_check_mark: |  | 2026-06-03 16:14:45+00:00 |
+| 761 | [netinvent/command_runner](https://github.com/netinvent/command_runner) | 42 |  | :heavy_check_mark: |  | 2026-12-24 16:09:45+00:00 |
 | 762 | [netneurolab/neuromaps](https://github.com/netneurolab/neuromaps) | 358 |  | :heavy_check_mark: |  | 2026-11-20 20:07:34+00:00 |
 | 763 | [networkx/networkx](https://github.com/networkx/networkx) | 17460 |  | :heavy_check_mark: |  | 2026-12-14 20:25:04+00:00 |
 | 764 | [neuralcoreorg/webui](https://github.com/neuralcoreorg/webui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 23:43:44+00:00 |
@@ -799,7 +799,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 784 | [nipraxis/textbook](https://github.com/nipraxis/textbook) | 17 |  | :heavy_check_mark: |  | 2023-09-17 23:11:14+00:00 |
 | 785 | [nipreps-data/*](https://github.com/nipreps-data) [(26)](READMEs/nipreps-data.md) | [1](READMEs/nipreps-data.md) | [:heavy_check_mark: (25)](READMEs/nipreps-data.md) | [:heavy_check_mark: (3)](READMEs/nipreps-data.md) |  | 2026-11-22 15:26:12+00:00 |
 | 786 | [nipreps/*](https://github.com/nipreps) [(13)](READMEs/nipreps.md) | [1555](READMEs/nipreps.md) |  | [:heavy_check_mark: (13)](READMEs/nipreps.md) |  | 2026-12-21 21:19:40+00:00 |
-| 787 | [nipy/*](https://github.com/nipy) [(6)](READMEs/nipy.md) | [2238](READMEs/nipy.md) | [:heavy_check_mark: (1)](READMEs/nipy.md) | [:heavy_check_mark: (6)](READMEs/nipy.md) |  | 2026-12-14 18:47:27+00:00 |
+| 787 | [nipy/*](https://github.com/nipy) [(6)](READMEs/nipy.md) | [2239](READMEs/nipy.md) | [:heavy_check_mark: (1)](READMEs/nipy.md) | [:heavy_check_mark: (6)](READMEs/nipy.md) |  | 2026-12-22 20:56:59+00:00 |
 | 788 | [nirajs2552/*](https://github.com/nirajs2552) [(2)](READMEs/nirajs2552.md) | [0](READMEs/nirajs2552.md) |  | [:heavy_check_mark: (2)](READMEs/nirajs2552.md) |  | 2026-01-02 08:29:18+00:00 |
 | 789 | [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77328 |  | :heavy_check_mark: |  | 2025-05-27 20:05:19+00:00 |
 | 790 | [notasecret/gpt4all](https://github.com/notasecret/gpt4all) | 0 |  | :heavy_check_mark: |  | 2023-08-27 01:11:26+00:00 |
@@ -1029,7 +1029,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 1014 | [xinthink/sample-revealjs](https://github.com/xinthink/sample-revealjs) | 0 |  | :heavy_check_mark: |  | 2025-04-15 03:16:21+00:00 |
 | 1015 | [xkfisher/openwebui-terraform](https://github.com/xkfisher/openwebui-terraform) | 0 |  | :heavy_check_mark: |  | 2025-08-07 15:34:22+00:00 |
 | 1016 | [xlecours/*](https://github.com/xlecours) [(2)](READMEs/xlecours.md) | [0](READMEs/xlecours.md) | [:heavy_check_mark: (2)](READMEs/xlecours.md) |  |  | 2019-10-09 15:21:01+00:00 |
-| 1017 | [xournalpp/xournalpp](https://github.com/xournalpp/xournalpp) | 15815 |  | :heavy_check_mark: |  | 2026-12-13 15:00:30+00:00 |
+| 1017 | [xournalpp/xournalpp](https://github.com/xournalpp/xournalpp) | 15876 |  | :heavy_check_mark: |  | 2026-12-26 01:32:50+00:00 |
 | 1018 | [xuehaipeng2017/openwebui](https://github.com/xuehaipeng2017/openwebui) | 0 |  | :heavy_check_mark: |  | 2025-10-01 17:02:12+00:00 |
 | 1019 | [xulixin1968/*](https://github.com/xulixin1968) [(2)](READMEs/xulixin1968.md) | [0](READMEs/xulixin1968.md) |  | [:heavy_check_mark: (2)](READMEs/xulixin1968.md) |  | 2025-05-01 21:10:13+00:00 |
 | 1020 | [xxnuo/open-webui-slim](https://github.com/xxnuo/open-webui-slim) | 1552 |  | :heavy_check_mark: |  | 2026-04-02 10:28:05+00:00 |
@@ -1058,21 +1058,21 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 1043 | [zztdandan/acpbot](https://github.com/zztdandan/acpbot) | 1 |  | :heavy_check_mark: |  | 2026-07-08 08:28:33+00:00 |
 
 ## Inner circle
-| # | Repository (6801) | Stars (2417) | Dataset (6690) | `run` (192) | `containers-run` (9) | Last Modified |
+| # | Repository (6802) | Stars (2420) | Dataset (6691) | `run` (192) | `containers-run` (9) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [ReproNim/*](https://github.com/ReproNim) [(37)](READMEs/ReproNim.md) | [513](READMEs/ReproNim.md) | [:heavy_check_mark: (25)](READMEs/ReproNim.md) | [:heavy_check_mark: (24)](READMEs/ReproNim.md) | [:heavy_check_mark: (2)](READMEs/ReproNim.md) | 2026-12-21 08:12:06+00:00 |
 | 2 | [adswa/*](https://github.com/adswa) [(39)](READMEs/adswa.md) | [50](READMEs/adswa.md) | [:heavy_check_mark: (37)](READMEs/adswa.md) | [:heavy_check_mark: (14)](READMEs/adswa.md) | [:heavy_check_mark: (2)](READMEs/adswa.md) | 2024-01-17 12:26:38+00:00 |
 | 3 | [christian-monch/*](https://github.com/christian-monch) [(4)](READMEs/christian-monch.md) | [1](READMEs/christian-monch.md) | [:heavy_check_mark: (3)](READMEs/christian-monch.md) | [:heavy_check_mark: (2)](READMEs/christian-monch.md) |  | 2026-11-19 12:09:52+00:00 |
-| 4 | [con/*](https://github.com/con) [(29)](READMEs/con.md) | [155](READMEs/con.md) | [:heavy_check_mark: (2)](READMEs/con.md) | [:heavy_check_mark: (29)](READMEs/con.md) |  | 2026-12-22 21:21:26+00:00 |
+| 4 | [con/*](https://github.com/con) [(29)](READMEs/con.md) | [155](READMEs/con.md) | [:heavy_check_mark: (2)](READMEs/con.md) | [:heavy_check_mark: (29)](READMEs/con.md) |  | 2026-12-25 23:36:48+00:00 |
 | 5 | [dandi-containers/pynwb-mpi](https://github.com/dandi-containers/pynwb-mpi) | 0 |  | :heavy_check_mark: |  | 2019-10-20 21:58:30+00:00 |
-| 6 | [dandi/*](https://github.com/dandi) [(25)](READMEs/dandi.md) | [122](READMEs/dandi.md) | [:heavy_check_mark: (5)](READMEs/dandi.md) | [:heavy_check_mark: (23)](READMEs/dandi.md) |  | 2026-12-23 00:18:46+00:00 |
-| 7 | [dandisets/*](https://github.com/dandisets) [(1010)](READMEs/dandisets.md) | [19](READMEs/dandisets.md) | [:heavy_check_mark: (1010)](READMEs/dandisets.md) | [:heavy_check_mark: (1)](READMEs/dandisets.md) |  | 2026-12-25 11:46:20+00:00 |
-| 8 | [dandizarrs/*](https://github.com/dandizarrs) [(5450)](READMEs/dandizarrs.md) | [10](READMEs/dandizarrs.md) | [:heavy_check_mark: (5450)](READMEs/dandizarrs.md) |  |  | 2026-12-24 12:43:41+00:00 |
+| 6 | [dandi/*](https://github.com/dandi) [(25)](READMEs/dandi.md) | [122](READMEs/dandi.md) | [:heavy_check_mark: (5)](READMEs/dandi.md) | [:heavy_check_mark: (23)](READMEs/dandi.md) |  | 2026-12-26 07:05:37+00:00 |
+| 7 | [dandisets/*](https://github.com/dandisets) [(1010)](READMEs/dandisets.md) | [19](READMEs/dandisets.md) | [:heavy_check_mark: (1010)](READMEs/dandisets.md) | [:heavy_check_mark: (1)](READMEs/dandisets.md) |  | 2026-12-26 02:07:33+00:00 |
+| 8 | [dandizarrs/*](https://github.com/dandizarrs) [(5451)](READMEs/dandizarrs.md) | [10](READMEs/dandizarrs.md) | [:heavy_check_mark: (5451)](READMEs/dandizarrs.md) |  |  | 2026-12-25 14:05:12+00:00 |
 | 9 | [datalad-collection-1/*](https://github.com/datalad-collection-1) [(6)](READMEs/datalad-collection-1.md) | [1](READMEs/datalad-collection-1.md) | [:heavy_check_mark: (6)](READMEs/datalad-collection-1.md) |  |  | 2018-12-04 19:09:16+00:00 |
 | 10 | [datalad-datasets/*](https://github.com/datalad-datasets) [(19)](READMEs/datalad-datasets.md) | [234](READMEs/datalad-datasets.md) | [:heavy_check_mark: (19)](READMEs/datalad-datasets.md) | [:heavy_check_mark: (13)](READMEs/datalad-datasets.md) |  | 2026-07-07 17:47:13+00:00 |
 | 11 | [datalad-handbook/*](https://github.com/datalad-handbook) [(11)](READMEs/datalad-handbook.md) | [194](READMEs/datalad-handbook.md) | [:heavy_check_mark: (9)](READMEs/datalad-handbook.md) | [:heavy_check_mark: (7)](READMEs/datalad-handbook.md) | [:heavy_check_mark: (1)](READMEs/datalad-handbook.md) | 2026-07-16 12:08:38+00:00 |
 | 12 | [datalad-tester/*](https://github.com/datalad-tester) [(2)](READMEs/datalad-tester.md) | [0](READMEs/datalad-tester.md) | [:heavy_check_mark: (2)](READMEs/datalad-tester.md) | [:heavy_check_mark: (2)](READMEs/datalad-tester.md) |  | 2026-04-06 21:42:51+00:00 |
-| 13 | [datalad/*](https://github.com/datalad) [(48)](READMEs/datalad.md) | [869](READMEs/datalad.md) | [:heavy_check_mark: (26)](READMEs/datalad.md) | [:heavy_check_mark: (28)](READMEs/datalad.md) |  | 2026-12-12 19:23:11+00:00 |
+| 13 | [datalad/*](https://github.com/datalad) [(48)](READMEs/datalad.md) | [872](READMEs/datalad.md) | [:heavy_check_mark: (26)](READMEs/datalad.md) | [:heavy_check_mark: (28)](READMEs/datalad.md) |  | 2026-12-26 04:34:30+00:00 |
 | 14 | [dbic/*](https://github.com/dbic) [(3)](READMEs/dbic.md) | [5](READMEs/dbic.md) | [:heavy_check_mark: (1)](READMEs/dbic.md) | [:heavy_check_mark: (3)](READMEs/dbic.md) |  | 2026-12-07 22:49:09+00:00 |
 | 15 | [jsheunis/*](https://github.com/jsheunis) [(17)](READMEs/jsheunis.md) | [1](READMEs/jsheunis.md) | [:heavy_check_mark: (16)](READMEs/jsheunis.md) | [:heavy_check_mark: (1)](READMEs/jsheunis.md) |  | 2023-12-11 19:14:22+00:00 |
 | 16 | [mih/*](https://github.com/mih) [(6)](READMEs/mih.md) | [16](READMEs/mih.md) | [:heavy_check_mark: (5)](READMEs/mih.md) | [:heavy_check_mark: (1)](READMEs/mih.md) |  | 2024-04-12 13:44:49+00:00 |
