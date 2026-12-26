@@ -5,7 +5,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 # Summary
 - [GitHub](#github): [6774](#in-the-wild) in the wild + [6802](#inner-circle) inner-circle + [312](#gone) gone
 - [OSF](#osf): [211](#active) active + [83](#gone-1) gone
-- [GIN](#gin): [991](#active-1) active + [13](#gone-2) gone
+- [GIN](#gin): [998](#active-1) active + [13](#gone-2) gone
 - [hub.datalad.org](#hubdataladorg): [4634](#active-2) active + [1](#gone-3) gone
 - [ATRIS](#atris): [120](#active-3) active + [0](#gone-4) gone
 
@@ -1630,7 +1630,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 
 # GIN
 ## Active
-| # | Repository (991) | Stars (16) | Last Modified |
+| # | Repository (998) | Stars (16) | Last Modified |
 | --- | --- | --- | --- |
 | 1 | [AIDAqc_datasets/*](https://gin.g-node.org/AIDAqc_datasets) [(14)](READMEs/gin/AIDAqc_datasets.md) | [0](READMEs/gin/AIDAqc_datasets.md) | 2023-11-24 08:48:18+00:00 |
 | 2 | [AgataKoziol/polish-dataset-public](https://gin.g-node.org/AgataKoziol/polish-dataset-public) | 0 | 2024-03-19 18:22:38+00:00 |
@@ -1683,9 +1683,9 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 49 | [denizenslab/narratives_bilingualism_zh_en_fMRI](https://gin.g-node.org/denizenslab/narratives_bilingualism_zh_en_fMRI) | 0 | 2026-06-06 23:41:15+00:00 |
 | 50 | [dg2103/Localizer](https://gin.g-node.org/dg2103/Localizer) | 0 | 2022-11-07 17:13:42+00:00 |
 | 51 | [dkp/sub-219_bids_datalad](https://gin.g-node.org/dkp/sub-219_bids_datalad) | 0 | 2020-07-25 03:02:31+00:00 |
-| 52 | [doi/*](https://gin.g-node.org/doi) [(38)](READMEs/gin/doi.md) | [0](READMEs/gin/doi.md) | 2026-12-18 14:39:41+00:00 |
+| 52 | [doi/*](https://gin.g-node.org/doi) [(45)](READMEs/gin/doi.md) | [0](READMEs/gin/doi.md) | 2026-12-21 15:38:59+00:00 |
 | 53 | [eithan89/Localizer](https://gin.g-node.org/eithan89/Localizer) | 0 | 2021-11-08 12:01:30+00:00 |
-| 54 | [et_psychedelics/*](https://gin.g-node.org/et_psychedelics) [(7)](READMEs/gin/et_psychedelics.md) | [0](READMEs/gin/et_psychedelics.md) | 2026-12-17 20:28:04+00:00 |
+| 54 | [et_psychedelics/*](https://gin.g-node.org/et_psychedelics) [(7)](READMEs/gin/et_psychedelics.md) | [0](READMEs/gin/et_psychedelics.md) | 2026-12-23 22:36:58+00:00 |
 | 55 | [fabiocat/experiment](https://gin.g-node.org/fabiocat/experiment) | 0 | 2025-10-16 20:37:16+00:00 |
 | 56 | [feilong/*](https://gin.g-node.org/feilong) [(3)](READMEs/gin/feilong.md) | [0](READMEs/gin/feilong.md) | 2023-03-08 14:51:08+00:00 |
 | 57 | [felixh/*](https://gin.g-node.org/felixh) [(337)](READMEs/gin/felixh.md) | [0](READMEs/gin/felixh.md) | 2025-09-04 22:38:05+00:00 |
@@ -1804,7 +1804,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 9 | [hcp-openaccess/*](https://hub.datalad.org/hcp-openaccess) [(4550)](READMEs/hub-datalad-org/hcp-openaccess.md) | [0](READMEs/hub-datalad-org/hcp-openaccess.md) | 2025-09-12 13:07:17+00:00 |
 | 10 | [j.goddard/*](https://hub.datalad.org/j.goddard) [(3)](READMEs/hub-datalad-org/j.goddard.md) | [0](READMEs/hub-datalad-org/j.goddard.md) | 2025-09-12 13:07:21+00:00 |
 | 11 | [jsheunis/docs.trr379.de](https://hub.datalad.org/jsheunis/docs.trr379.de) | 0 | 2025-09-12 13:07:21+00:00 |
-| 12 | [leej3/con-site-specific-annex](https://hub.datalad.org/leej3/con-site-specific-annex) | 0 | 2026-12-04 13:56:13+00:00 |
+| 12 | [leej3/con-site-specific-annex](https://hub.datalad.org/leej3/con-site-specific-annex) | 0 | 2026-12-23 02:54:14+00:00 |
 | 13 | [m-wierzba/*](https://hub.datalad.org/m-wierzba) [(4)](READMEs/hub-datalad-org/m-wierzba.md) | [0](READMEs/hub-datalad-org/m-wierzba.md) | 2025-10-19 10:25:40+00:00 |
 | 14 | [mih/p2phttp-test](https://hub.datalad.org/mih/p2phttp-test) | 0 | 2025-09-12 13:07:22+00:00 |
 | 15 | [mslw/*](https://hub.datalad.org/mslw) [(5)](READMEs/hub-datalad-org/mslw.md) | [0](READMEs/hub-datalad-org/mslw.md) | 2025-09-12 14:27:27+00:00 |
@@ -1813,7 +1813,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | 18 | [studyforrest/*](https://hub.datalad.org/studyforrest) [(3)](READMEs/hub-datalad-org/studyforrest.md) | [0](READMEs/hub-datalad-org/studyforrest.md) | 2025-09-12 13:07:20+00:00 |
 | 19 | [test-resources/*](https://hub.datalad.org/test-resources) [(4)](READMEs/hub-datalad-org/test-resources.md) | [0](READMEs/hub-datalad-org/test-resources.md) | 2025-09-12 13:07:18+00:00 |
 | 20 | [wjm/datalad-blog](https://hub.datalad.org/wjm/datalad-blog) | 0 | 2026-12-13 18:55:40+00:00 |
-| 21 | [www/*](https://hub.datalad.org/www) [(2)](READMEs/hub-datalad-org/www.md) | [0](READMEs/hub-datalad-org/www.md) | 2026-12-10 03:04:27+00:00 |
+| 21 | [www/*](https://hub.datalad.org/www) [(2)](READMEs/hub-datalad-org/www.md) | [0](READMEs/hub-datalad-org/www.md) | 2026-12-22 15:16:27+00:00 |
 | 22 | [yarikoptic/dandi-000029](https://hub.datalad.org/yarikoptic/dandi-000029) | 0 | 2025-09-12 13:07:22+00:00 |
 
 ## Gone
@@ -1827,7 +1827,7 @@ This file is automatically updated using GitHub Actions workflows. It lists Git 
 | --- | --- | --- | --- |
 | 1 | [CAIRT/*](https://atris.fz-juelich.de/CAIRT) [(6)](READMEs/atris/CAIRT.md) | [0](READMEs/atris/CAIRT.md) | 2026-01-13 10:49:56+00:00 |
 | 2 | [CRISTA/*](https://atris.fz-juelich.de/CRISTA) [(4)](READMEs/atris/CRISTA.md) | [0](READMEs/atris/CRISTA.md) | 2026-10-16 14:09:38+00:00 |
-| 3 | [MeteoCloud/*](https://atris.fz-juelich.de/MeteoCloud) [(89)](READMEs/atris/MeteoCloud.md) | [0](READMEs/atris/MeteoCloud.md) | 2026-12-14 05:00:40+00:00 |
+| 3 | [MeteoCloud/*](https://atris.fz-juelich.de/MeteoCloud) [(89)](READMEs/atris/MeteoCloud.md) | [0](READMEs/atris/MeteoCloud.md) | 2026-12-21 21:35:57+00:00 |
 | 4 | [b.vogel/*](https://atris.fz-juelich.de/b.vogel) [(5)](READMEs/atris/b.vogel.md) | [0](READMEs/atris/b.vogel.md) | 2026-09-18 07:27:36+00:00 |
 | 5 | [g.guenther/*](https://atris.fz-juelich.de/g.guenther) [(5)](READMEs/atris/g.guenther.md) | [1](READMEs/atris/g.guenther.md) | 2026-12-02 12:20:35+00:00 |
 | 6 | [m.risse/*](https://atris.fz-juelich.de/m.risse) [(9)](READMEs/atris/m.risse.md) | [0](READMEs/atris/m.risse.md) | 2026-10-13 10:45:45+00:00 |
