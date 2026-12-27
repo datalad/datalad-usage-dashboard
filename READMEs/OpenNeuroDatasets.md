@@ -1672,7 +1672,7 @@
 | 1669 | [OpenNeuroDatasets/ds007588](https://github.com/OpenNeuroDatasets/ds007588) | 0 | :heavy_check_mark: |  |  | 2026-03-27 21:18:17+00:00 |
 | 1670 | [OpenNeuroDatasets/ds007591](https://github.com/OpenNeuroDatasets/ds007591) | 0 | :heavy_check_mark: |  |  | 2026-09-29 23:57:07+00:00 |
 | 1671 | [OpenNeuroDatasets/ds007602](https://github.com/OpenNeuroDatasets/ds007602) | 0 | :heavy_check_mark: |  |  | 2026-10-08 23:02:34+00:00 |
-| 1672 | [OpenNeuroDatasets/ds007605](https://github.com/OpenNeuroDatasets/ds007605) | 0 | :heavy_check_mark: |  |  | 2026-10-13 04:52:35+00:00 |
+| 1672 | [OpenNeuroDatasets/ds007605](https://github.com/OpenNeuroDatasets/ds007605) | 0 | :heavy_check_mark: |  |  | 2026-12-17 12:12:52+00:00 |
 | 1673 | [OpenNeuroDatasets/ds007606](https://github.com/OpenNeuroDatasets/ds007606) | 0 | :heavy_check_mark: |  |  | 2026-04-02 13:26:18+00:00 |
 | 1674 | [OpenNeuroDatasets/ds007609](https://github.com/OpenNeuroDatasets/ds007609) | 0 | :heavy_check_mark: |  |  | 2026-03-31 19:16:54+00:00 |
 | 1675 | [OpenNeuroDatasets/ds007615](https://github.com/OpenNeuroDatasets/ds007615) | 0 | :heavy_check_mark: |  |  | 2026-04-02 11:54:16+00:00 |
@@ -1794,7 +1794,7 @@
 | 1791 | [OpenNeuroDatasets/ds008349](https://github.com/OpenNeuroDatasets/ds008349) | 0 | :heavy_check_mark: |  |  | 2026-09-30 13:15:54+00:00 |
 | 1792 | [OpenNeuroDatasets/ds008366](https://github.com/OpenNeuroDatasets/ds008366) | 0 | :heavy_check_mark: |  |  | 2026-10-12 20:40:57+00:00 |
 | 1793 | [OpenNeuroDatasets/ds008384](https://github.com/OpenNeuroDatasets/ds008384) | 0 | :heavy_check_mark: |  |  | 2026-11-04 16:10:55+00:00 |
-| 1794 | [OpenNeuroDatasets/ds008427](https://github.com/OpenNeuroDatasets/ds008427) | 0 | :heavy_check_mark: |  |  | 2026-12-14 22:57:42+00:00 |
+| 1794 | [OpenNeuroDatasets/ds008427](https://github.com/OpenNeuroDatasets/ds008427) | 0 | :heavy_check_mark: |  |  | 2026-12-15 16:56:15+00:00 |
 | 1795 | [OpenNeuroDatasets/ds008446](https://github.com/OpenNeuroDatasets/ds008446) | 0 | :heavy_check_mark: |  |  | 2026-07-23 15:45:04+00:00 |
 | 1796 | [OpenNeuroDatasets/ds008447](https://github.com/OpenNeuroDatasets/ds008447) | 0 | :heavy_check_mark: |  |  | 2026-08-26 19:00:28+00:00 |
 | 1797 | [OpenNeuroDatasets/ds008453](https://github.com/OpenNeuroDatasets/ds008453) | 0 | :heavy_check_mark: |  |  | 2026-10-27 09:38:08+00:00 |
