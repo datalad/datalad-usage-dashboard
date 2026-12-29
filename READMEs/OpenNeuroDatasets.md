@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (1913) | Stars (584) | Dataset (1913) | `run` (3) | `containers-run` (1) | Last Modified |
+| # | Repository (1913) | Stars (585) | Dataset (1913) | `run` (3) | `containers-run` (1) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [OpenNeuroDatasets/ds000001](https://github.com/OpenNeuroDatasets/ds000001) | 1 | :heavy_check_mark: |  |  | 2020-09-01 17:26:01+00:00 |
 | 2 | [OpenNeuroDatasets/ds000002](https://github.com/OpenNeuroDatasets/ds000002) | 2 | :heavy_check_mark: |  |  | 2020-08-17 19:59:17+00:00 |
@@ -1880,7 +1880,7 @@
 | 1877 | [OpenNeuroDatasets/ds008958](https://github.com/OpenNeuroDatasets/ds008958) | 0 | :heavy_check_mark: |  |  | 2026-11-01 04:06:20+00:00 |
 | 1878 | [OpenNeuroDatasets/ds008959](https://github.com/OpenNeuroDatasets/ds008959) | 0 | :heavy_check_mark: |  |  | 2026-11-03 09:53:44+00:00 |
 | 1879 | [OpenNeuroDatasets/ds008968](https://github.com/OpenNeuroDatasets/ds008968) | 0 | :heavy_check_mark: |  |  | 2026-10-28 12:57:41+00:00 |
-| 1880 | [OpenNeuroDatasets/ds008970](https://github.com/OpenNeuroDatasets/ds008970) | 0 | :heavy_check_mark: |  |  | 2026-11-19 03:25:32+00:00 |
+| 1880 | [OpenNeuroDatasets/ds008970](https://github.com/OpenNeuroDatasets/ds008970) | 1 | :heavy_check_mark: |  |  | 2026-11-19 03:25:32+00:00 |
 | 1881 | [OpenNeuroDatasets/ds008973](https://github.com/OpenNeuroDatasets/ds008973) | 0 | :heavy_check_mark: |  |  | 2026-10-25 01:44:52+00:00 |
 | 1882 | [OpenNeuroDatasets/ds008985](https://github.com/OpenNeuroDatasets/ds008985) | 0 | :heavy_check_mark: |  |  | 2026-10-26 05:07:27+00:00 |
 | 1883 | [OpenNeuroDatasets/ds008987](https://github.com/OpenNeuroDatasets/ds008987) | 0 | :heavy_check_mark: |  |  | 2026-10-24 22:08:15+00:00 |

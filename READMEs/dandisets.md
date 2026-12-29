@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (987) | Stars (18) | Dataset (987) | `run` (1) | `containers-run` | Last Modified |
+| # | Repository (988) | Stars (18) | Dataset (988) | `run` (1) | `containers-run` | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [dandisets/000003](https://github.com/dandisets/000003) | 0 | :heavy_check_mark: |  |  | 2026-11-22 21:45:26+00:00 |
 | 2 | [dandisets/000004](https://github.com/dandisets/000004) | 0 | :heavy_check_mark: |  |  | 2026-05-28 09:22:27+00:00 |
@@ -985,9 +985,10 @@
 | 982 | [dandisets/002181](https://github.com/dandisets/002181) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:46:20+00:00 |
 | 983 | [dandisets/002182](https://github.com/dandisets/002182) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:43:08+00:00 |
 | 984 | [dandisets/002184](https://github.com/dandisets/002184) | 0 | :heavy_check_mark: |  |  | 2026-12-25 11:44:12+00:00 |
-| 985 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
-| 986 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
-| 987 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
+| 985 | [dandisets/002185](https://github.com/dandisets/002185) | 0 | :heavy_check_mark: |  |  | 2026-12-29 02:02:16+00:00 |
+| 986 | [dandisets/SenzaiNeuron2017](https://github.com/dandisets/SenzaiNeuron2017) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:39:38+00:00 |
+| 987 | [dandisets/najafi-2018-nwb](https://github.com/dandisets/najafi-2018-nwb) | 0 | :heavy_check_mark: |  |  | 2019-09-27 20:29:19+00:00 |
+| 988 | [dandisets/nwb_test_data](https://github.com/dandisets/nwb_test_data) | 0 | :heavy_check_mark: |  |  | 2019-10-09 00:35:08+00:00 |
 
 ## Gone
 | # | Repository (23) | Stars (1) | Dataset (23) | `run` | `containers-run` | Last Modified |
