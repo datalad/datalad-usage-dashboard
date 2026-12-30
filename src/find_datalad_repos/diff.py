@@ -11,7 +11,8 @@ from .record import RepoRecord
 
 
 class Ided(Protocol):
-    id: int
+    @property
+    def id(self) -> int | str | None: ...
 
 
 D = TypeVar("D", bound="Ided")
