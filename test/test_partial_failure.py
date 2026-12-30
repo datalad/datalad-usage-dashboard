@@ -1,6 +1,8 @@
 """One host failing must not discard or retire the other hosts' data."""
 import json
 import subprocess
+from collections.abc import Iterator
+from pathlib import Path
 from click.testing import CliRunner
 import pytest
 from find_datalad_repos.__main__ import main
@@ -37,13 +39,15 @@ SEED = {
 }
 
 
-def git(*args):
+def git(*args: str) -> str:
     return subprocess.run(
         ["git", *args], check=True, capture_output=True, text=True
     ).stdout
 
 
-def test_failed_host_leaves_its_collection_intact(tmp_path, monkeypatch):
+def test_failed_host_leaves_its_collection_intact(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
     monkeypatch.chdir(tmp_path)
     git("init", "-q", ".")
     git("config", "user.email", "test@example.com")
@@ -55,7 +59,7 @@ def test_failed_host_leaves_its_collection_intact(tmp_path, monkeypatch):
     git("add", "-A")
     git("commit", "-qm", "seed")
 
-    def osf_boom(self):
+    def osf_boom(self: OSFSearcher) -> Iterator[OSFRepo]:
         # Yield one repo before failing, so a naive "keep what we got"
         # implementation would retire the other seeded OSF repo.
         yield OSFRepo(
@@ -63,7 +67,7 @@ def test_failed_host_leaves_its_collection_intact(tmp_path, monkeypatch):
         )
         raise RuntimeError("simulated OSF 502")
 
-    def gin_ok(self):
+    def gin_ok(self: GINSearcher) -> Iterator[GINRepo]:
         yield GINRepo(
             id=1,
             name="owner/repo",
@@ -91,15 +95,15 @@ def test_failed_host_leaves_its_collection_intact(tmp_path, monkeypatch):
     assert "failed: OSF" in git("log", "-1", "--pretty=%s")
 
 
-def osf(ident, status):
+def osf(ident: str, status: Status) -> OSFRepo:
     return OSFRepo(url=f"https://osf.io/{ident}/", id=ident, name=ident, status=status)
 
 
-def test_gone_flip_ceiling():
+def test_gone_flip_ceiling() -> None:
     """A mass retirement is refused; ordinary churn is not."""
     before = [osf(f"r{i:03d}", Status.ACTIVE) for i in range(200)]
 
-    def retire(n):
+    def retire(n: int) -> list[OSFRepo]:
         return [
             osf(r.id, Status.GONE if i < n else Status.ACTIVE)
             for i, r in enumerate(before)
@@ -113,7 +117,7 @@ def test_gone_flip_ceiling():
         check_gone_flip(RepoHost.OSF, before, retire(200))
 
 
-def test_gone_flip_ceiling_floor_protects_small_hosts():
+def test_gone_flip_ceiling_floor_protects_small_hosts() -> None:
     """A tiny host must not have a ceiling of nearly zero."""
     before = [osf(f"r{i}", Status.ACTIVE) for i in range(12)]
     after = [
@@ -122,7 +126,9 @@ def test_gone_flip_ceiling_floor_protects_small_hosts():
     check_gone_flip(RepoHost.OSF, before, after)
 
 
-def test_missing_record_does_not_rebuild_over_a_tracked_one(tmp_path, monkeypatch):
+def test_missing_record_does_not_rebuild_over_a_tracked_one(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
     """A vanished record file must abort, not rebuild the dashboard from one run.
 
     Every host would otherwise see an empty prior collection, which also
@@ -138,7 +144,7 @@ def test_missing_record_does_not_rebuild_over_a_tracked_one(tmp_path, monkeypatc
     git("commit", "-qm", "seed")
     (tmp_path / "datalad-repos.json").unlink()
 
-    def gin_ok(self):
+    def gin_ok(self: GINSearcher) -> Iterator[GINRepo]:
         yield GINRepo(
             id=1,
             name="owner/repo",
