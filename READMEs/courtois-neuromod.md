@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (120) | Stars (158) | Dataset (84) | `run` (56) | `containers-run` (34) | Last Modified |
+| # | Repository (120) | Stars (160) | Dataset (84) | `run` (56) | `containers-run` (34) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [courtois-neuromod/IBC](https://github.com/courtois-neuromod/IBC) | 0 | :heavy_check_mark: |  |  | 2020-05-27 13:39:11+00:00 |
 | 2 | [courtois-neuromod/algonauts_2025.competitors](https://github.com/courtois-neuromod/algonauts_2025.competitors) | 73 | :heavy_check_mark: |  |  | 2026-12-02 10:07:40+00:00 |
@@ -14,7 +14,7 @@
 | 11 | [courtois-neuromod/cimaq_fmriprep](https://github.com/courtois-neuromod/cimaq_fmriprep) | 0 | :heavy_check_mark: |  |  | 2021-09-25 19:52:39+00:00 |
 | 12 | [courtois-neuromod/cneuromod](https://github.com/courtois-neuromod/cneuromod) | 25 | :heavy_check_mark: |  |  | 2026-05-13 19:32:39+00:00 |
 | 13 | [courtois-neuromod/cneuromod-things](https://github.com/courtois-neuromod/cneuromod-things) | 9 | :heavy_check_mark: |  |  | 2026-05-07 15:42:47+00:00 |
-| 14 | [courtois-neuromod/cneuromod.all](https://github.com/courtois-neuromod/cneuromod.all) | 9 | :heavy_check_mark: |  |  | 2026-12-15 00:34:03+00:00 |
+| 14 | [courtois-neuromod/cneuromod.all](https://github.com/courtois-neuromod/cneuromod.all) | 11 | :heavy_check_mark: |  |  | 2026-12-29 15:40:04+00:00 |
 | 15 | [courtois-neuromod/cneuromod.all.comparison](https://github.com/courtois-neuromod/cneuromod.all.comparison) | 0 | :heavy_check_mark: |  |  | 2026-12-02 15:25:16+00:00 |
 | 16 | [courtois-neuromod/cneuromod.fmriprep](https://github.com/courtois-neuromod/cneuromod.fmriprep) | 0 | :heavy_check_mark: |  |  | 2026-05-12 15:33:49+00:00 |
 | 17 | [courtois-neuromod/cneuromod.processed](https://github.com/courtois-neuromod/cneuromod.processed) | 3 | :heavy_check_mark: |  |  | 2026-05-12 15:34:01+00:00 |

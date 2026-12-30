@@ -334,7 +334,7 @@
 | 331 | [dandisets/000689](https://github.com/dandisets/000689) | 0 | :heavy_check_mark: |  |  | 2026-09-29 16:15:10+00:00 |
 | 332 | [dandisets/000690](https://github.com/dandisets/000690) | 0 | :heavy_check_mark: |  |  | 2026-03-30 22:03:11+00:00 |
 | 333 | [dandisets/000691](https://github.com/dandisets/000691) | 0 | :heavy_check_mark: |  |  | 2026-12-14 12:31:08+00:00 |
-| 334 | [dandisets/000692](https://github.com/dandisets/000692) | 1 | :heavy_check_mark: |  |  | 2026-12-16 14:00:44+00:00 |
+| 334 | [dandisets/000692](https://github.com/dandisets/000692) | 1 | :heavy_check_mark: |  |  | 2026-12-25 09:48:28+00:00 |
 | 335 | [dandisets/000693](https://github.com/dandisets/000693) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:13:01+00:00 |
 | 336 | [dandisets/000694](https://github.com/dandisets/000694) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:13:02+00:00 |
 | 337 | [dandisets/000695](https://github.com/dandisets/000695) | 1 | :heavy_check_mark: |  |  | 2025-09-12 18:13:03+00:00 |
@@ -413,8 +413,8 @@
 | 410 | [dandisets/000950](https://github.com/dandisets/000950) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:25+00:00 |
 | 411 | [dandisets/000951](https://github.com/dandisets/000951) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:31+00:00 |
 | 412 | [dandisets/000952](https://github.com/dandisets/000952) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:27+00:00 |
-| 413 | [dandisets/000953](https://github.com/dandisets/000953) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:27+00:00 |
-| 414 | [dandisets/000954](https://github.com/dandisets/000954) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:28+00:00 |
+| 413 | [dandisets/000953](https://github.com/dandisets/000953) | 0 | :heavy_check_mark: |  |  | 2026-12-29 00:12:27+00:00 |
+| 414 | [dandisets/000954](https://github.com/dandisets/000954) | 0 | :heavy_check_mark: |  |  | 2026-12-29 00:12:32+00:00 |
 | 415 | [dandisets/000955](https://github.com/dandisets/000955) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:30+00:00 |
 | 416 | [dandisets/000956](https://github.com/dandisets/000956) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:30+00:00 |
 | 417 | [dandisets/000957](https://github.com/dandisets/000957) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:16:40+00:00 |

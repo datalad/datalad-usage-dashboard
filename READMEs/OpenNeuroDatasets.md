@@ -1,5 +1,5 @@
 ## Active
-| # | Repository (1913) | Stars (585) | Dataset (1913) | `run` (3) | `containers-run` (1) | Last Modified |
+| # | Repository (1914) | Stars (585) | Dataset (1914) | `run` (3) | `containers-run` (1) | Last Modified |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [OpenNeuroDatasets/ds000001](https://github.com/OpenNeuroDatasets/ds000001) | 1 | :heavy_check_mark: |  |  | 2020-09-01 17:26:01+00:00 |
 | 2 | [OpenNeuroDatasets/ds000002](https://github.com/OpenNeuroDatasets/ds000002) | 2 | :heavy_check_mark: |  |  | 2020-08-17 19:59:17+00:00 |
@@ -1895,25 +1895,26 @@
 | 1892 | [OpenNeuroDatasets/ds009081](https://github.com/OpenNeuroDatasets/ds009081) | 0 | :heavy_check_mark: |  |  | 2026-11-07 04:58:47+00:00 |
 | 1893 | [OpenNeuroDatasets/ds009082](https://github.com/OpenNeuroDatasets/ds009082) | 0 | :heavy_check_mark: |  |  | 2026-11-26 03:55:24+00:00 |
 | 1894 | [OpenNeuroDatasets/ds009090](https://github.com/OpenNeuroDatasets/ds009090) | 0 | :heavy_check_mark: |  |  | 2026-11-10 20:00:12+00:00 |
-| 1895 | [OpenNeuroDatasets/ds009097](https://github.com/OpenNeuroDatasets/ds009097) | 0 | :heavy_check_mark: |  |  | 2026-11-11 14:48:49+00:00 |
-| 1896 | [OpenNeuroDatasets/ds009107](https://github.com/OpenNeuroDatasets/ds009107) | 0 | :heavy_check_mark: |  |  | 2026-12-16 20:05:35+00:00 |
-| 1897 | [OpenNeuroDatasets/ds009115](https://github.com/OpenNeuroDatasets/ds009115) | 0 | :heavy_check_mark: |  |  | 2026-11-16 15:28:05+00:00 |
-| 1898 | [OpenNeuroDatasets/ds009125](https://github.com/OpenNeuroDatasets/ds009125) | 0 | :heavy_check_mark: |  |  | 2026-11-18 15:39:30+00:00 |
-| 1899 | [OpenNeuroDatasets/ds009126](https://github.com/OpenNeuroDatasets/ds009126) | 0 | :heavy_check_mark: |  |  | 2026-11-18 17:19:37+00:00 |
-| 1900 | [OpenNeuroDatasets/ds009133](https://github.com/OpenNeuroDatasets/ds009133) | 0 | :heavy_check_mark: |  |  | 2026-11-23 01:14:40+00:00 |
-| 1901 | [OpenNeuroDatasets/ds009134](https://github.com/OpenNeuroDatasets/ds009134) | 0 | :heavy_check_mark: |  |  | 2026-11-23 12:07:14+00:00 |
-| 1902 | [OpenNeuroDatasets/ds009136](https://github.com/OpenNeuroDatasets/ds009136) | 0 | :heavy_check_mark: |  |  | 2026-11-21 17:52:04+00:00 |
-| 1903 | [OpenNeuroDatasets/ds009142](https://github.com/OpenNeuroDatasets/ds009142) | 0 | :heavy_check_mark: |  |  | 2026-12-09 17:26:28+00:00 |
-| 1904 | [OpenNeuroDatasets/ds009145](https://github.com/OpenNeuroDatasets/ds009145) | 0 | :heavy_check_mark: |  |  | 2026-11-30 01:57:08+00:00 |
-| 1905 | [OpenNeuroDatasets/ds009147](https://github.com/OpenNeuroDatasets/ds009147) | 0 | :heavy_check_mark: |  |  | 2026-11-30 21:44:07+00:00 |
-| 1906 | [OpenNeuroDatasets/ds009150](https://github.com/OpenNeuroDatasets/ds009150) | 0 | :heavy_check_mark: |  |  | 2026-12-02 11:31:48+00:00 |
-| 1907 | [OpenNeuroDatasets/ds009152](https://github.com/OpenNeuroDatasets/ds009152) | 0 | :heavy_check_mark: |  |  | 2026-12-09 16:25:53+00:00 |
-| 1908 | [OpenNeuroDatasets/ds009155](https://github.com/OpenNeuroDatasets/ds009155) | 0 | :heavy_check_mark: |  |  | 2026-12-03 21:00:11+00:00 |
-| 1909 | [OpenNeuroDatasets/ds009167](https://github.com/OpenNeuroDatasets/ds009167) | 0 | :heavy_check_mark: |  |  | 2026-12-10 20:34:35+00:00 |
-| 1910 | [OpenNeuroDatasets/ds009169](https://github.com/OpenNeuroDatasets/ds009169) | 0 | :heavy_check_mark: |  |  | 2026-12-07 16:44:59+00:00 |
-| 1911 | [OpenNeuroDatasets/ds009181](https://github.com/OpenNeuroDatasets/ds009181) | 0 | :heavy_check_mark: |  |  | 2026-12-10 06:01:54+00:00 |
-| 1912 | [OpenNeuroDatasets/ds009187](https://github.com/OpenNeuroDatasets/ds009187) | 0 | :heavy_check_mark: |  |  | 2026-12-10 18:45:06+00:00 |
-| 1913 | [OpenNeuroDatasets/ds009189](https://github.com/OpenNeuroDatasets/ds009189) | 0 | :heavy_check_mark: |  |  | 2026-12-11 18:44:38+00:00 |
+| 1895 | [OpenNeuroDatasets/ds009096](https://github.com/OpenNeuroDatasets/ds009096) | 0 | :heavy_check_mark: |  |  | 2026-12-29 20:42:39+00:00 |
+| 1896 | [OpenNeuroDatasets/ds009097](https://github.com/OpenNeuroDatasets/ds009097) | 0 | :heavy_check_mark: |  |  | 2026-11-11 14:48:49+00:00 |
+| 1897 | [OpenNeuroDatasets/ds009107](https://github.com/OpenNeuroDatasets/ds009107) | 0 | :heavy_check_mark: |  |  | 2026-12-16 20:05:35+00:00 |
+| 1898 | [OpenNeuroDatasets/ds009115](https://github.com/OpenNeuroDatasets/ds009115) | 0 | :heavy_check_mark: |  |  | 2026-11-16 15:28:05+00:00 |
+| 1899 | [OpenNeuroDatasets/ds009125](https://github.com/OpenNeuroDatasets/ds009125) | 0 | :heavy_check_mark: |  |  | 2026-11-18 15:39:30+00:00 |
+| 1900 | [OpenNeuroDatasets/ds009126](https://github.com/OpenNeuroDatasets/ds009126) | 0 | :heavy_check_mark: |  |  | 2026-11-18 17:19:37+00:00 |
+| 1901 | [OpenNeuroDatasets/ds009133](https://github.com/OpenNeuroDatasets/ds009133) | 0 | :heavy_check_mark: |  |  | 2026-11-23 01:14:40+00:00 |
+| 1902 | [OpenNeuroDatasets/ds009134](https://github.com/OpenNeuroDatasets/ds009134) | 0 | :heavy_check_mark: |  |  | 2026-11-23 12:07:14+00:00 |
+| 1903 | [OpenNeuroDatasets/ds009136](https://github.com/OpenNeuroDatasets/ds009136) | 0 | :heavy_check_mark: |  |  | 2026-11-21 17:52:04+00:00 |
+| 1904 | [OpenNeuroDatasets/ds009142](https://github.com/OpenNeuroDatasets/ds009142) | 0 | :heavy_check_mark: |  |  | 2026-12-09 17:26:28+00:00 |
+| 1905 | [OpenNeuroDatasets/ds009145](https://github.com/OpenNeuroDatasets/ds009145) | 0 | :heavy_check_mark: |  |  | 2026-11-30 01:57:08+00:00 |
+| 1906 | [OpenNeuroDatasets/ds009147](https://github.com/OpenNeuroDatasets/ds009147) | 0 | :heavy_check_mark: |  |  | 2026-11-30 21:44:07+00:00 |
+| 1907 | [OpenNeuroDatasets/ds009150](https://github.com/OpenNeuroDatasets/ds009150) | 0 | :heavy_check_mark: |  |  | 2026-12-02 11:31:48+00:00 |
+| 1908 | [OpenNeuroDatasets/ds009152](https://github.com/OpenNeuroDatasets/ds009152) | 0 | :heavy_check_mark: |  |  | 2026-12-09 16:25:53+00:00 |
+| 1909 | [OpenNeuroDatasets/ds009155](https://github.com/OpenNeuroDatasets/ds009155) | 0 | :heavy_check_mark: |  |  | 2026-12-03 21:00:11+00:00 |
+| 1910 | [OpenNeuroDatasets/ds009167](https://github.com/OpenNeuroDatasets/ds009167) | 0 | :heavy_check_mark: |  |  | 2026-12-10 20:34:35+00:00 |
+| 1911 | [OpenNeuroDatasets/ds009169](https://github.com/OpenNeuroDatasets/ds009169) | 0 | :heavy_check_mark: |  |  | 2026-12-07 16:44:59+00:00 |
+| 1912 | [OpenNeuroDatasets/ds009181](https://github.com/OpenNeuroDatasets/ds009181) | 0 | :heavy_check_mark: |  |  | 2026-12-10 06:01:54+00:00 |
+| 1913 | [OpenNeuroDatasets/ds009187](https://github.com/OpenNeuroDatasets/ds009187) | 0 | :heavy_check_mark: |  |  | 2026-12-10 18:45:06+00:00 |
+| 1914 | [OpenNeuroDatasets/ds009189](https://github.com/OpenNeuroDatasets/ds009189) | 0 | :heavy_check_mark: |  |  | 2026-12-11 18:44:38+00:00 |
 
 ## Gone
 | # | Repository (48) | Stars (2) | Dataset (48) | `run` | `containers-run` | Last Modified |
