@@ -551,7 +551,7 @@
 | 548 | [dandisets/001256](https://github.com/dandisets/001256) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:19:41+00:00 |
 | 549 | [dandisets/001257](https://github.com/dandisets/001257) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:19:41+00:00 |
 | 550 | [dandisets/001258](https://github.com/dandisets/001258) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:19:43+00:00 |
-| 551 | [dandisets/001259](https://github.com/dandisets/001259) | 0 | :heavy_check_mark: |  |  | 2026-10-14 10:01:20+00:00 |
+| 551 | [dandisets/001259](https://github.com/dandisets/001259) | 0 | :heavy_check_mark: |  |  | 2026-12-31 04:00:35+00:00 |
 | 552 | [dandisets/001260](https://github.com/dandisets/001260) | 0 | :heavy_check_mark: |  |  | 2026-12-10 23:00:50+00:00 |
 | 553 | [dandisets/001261](https://github.com/dandisets/001261) | 0 | :heavy_check_mark: |  |  | 2026-09-29 16:15:44+00:00 |
 | 554 | [dandisets/001262](https://github.com/dandisets/001262) | 0 | :heavy_check_mark: |  |  | 2025-09-12 18:19:49+00:00 |
@@ -807,7 +807,7 @@
 | 804 | [dandisets/001766](https://github.com/dandisets/001766) | 0 | :heavy_check_mark: |  |  | 2026-03-13 17:04:17+00:00 |
 | 805 | [dandisets/001767](https://github.com/dandisets/001767) | 0 | :heavy_check_mark: |  |  | 2026-03-18 15:05:46+00:00 |
 | 806 | [dandisets/001768](https://github.com/dandisets/001768) | 1 | :heavy_check_mark: |  |  | 2026-10-08 05:28:00+00:00 |
-| 807 | [dandisets/001769](https://github.com/dandisets/001769) | 0 | :heavy_check_mark: |  |  | 2026-12-17 16:14:33+00:00 |
+| 807 | [dandisets/001769](https://github.com/dandisets/001769) | 0 | :heavy_check_mark: |  |  | 2026-12-31 23:48:15+00:00 |
 | 808 | [dandisets/001771](https://github.com/dandisets/001771) | 0 | :heavy_check_mark: |  |  | 2026-04-09 16:06:39+00:00 |
 | 809 | [dandisets/001773](https://github.com/dandisets/001773) | 0 | :heavy_check_mark: |  |  | 2026-08-21 21:47:09+00:00 |
 | 810 | [dandisets/001775](https://github.com/dandisets/001775) | 0 | :heavy_check_mark: |  |  | 2026-04-18 06:03:54+00:00 |
